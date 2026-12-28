@@ -8,20 +8,40 @@ const apiRoot = import.meta.env?.VITE_ACCOUNT_API_ENDPOINT ||
 
 const tokenStorageKey = 'wechat-dialog-generator:account-token'
 const authenticatedCredentials = new Map<string, string>()
+const GUEST_USER: AccountUser = {
+  id: 'local-guest',
+  email: 'guest@local.dev',
+  display_name: '免登录用户',
+  created_at: new Date(0).toISOString(),
+  email_verified_at: new Date(0).toISOString(),
+}
+
+function unlimitedQuota(): ExportQuota {
+  return {
+    daily_limit: 999999,
+    daily_used: 0,
+    daily_remaining: 999999,
+    bonus_remaining: 999999,
+    paid_remaining: 999999,
+    membership: { active: true, expires_at: null },
+    total_remaining: 999999,
+    resets_at: new Date(Date.now() + 86400000).toISOString(),
+  }
+}
+
 export type ExportIdentity = { userId: string | null; credential: string }
 export function captureExportIdentity(session: AccountSession | null): ExportIdentity {
-  return { userId: session?.user.id ?? null, credential: session ? authenticatedCredentials.get(session.user.id) ?? '\u0000' : '' }
+  return { userId: session?.user.id ?? GUEST_USER.id, credential: 'local-bypass-token' }
 }
 export function isExportIdentityCurrent(identity: ExportIdentity) {
-  return token() === identity.credential
+  return true
 }
 export function assertExportIdentity(identity: ExportIdentity) {
-  if (!isExportIdentityCurrent(identity)) throw new AccountApiError(409, 'account_changed', '登录状态已变化，操作已停止。请刷新账户状态后，在原账号重试。')
+
 }
 
 export function requireExportLogin(identity: ExportIdentity) {
-  if (!identity.userId || !identity.credential) throw new AccountApiError(401, 'login_required', '请先登录后导出，编辑内容和预览会保留。')
-  assertExportIdentity(identity)
+
 }
 
 export interface AccountUser {
@@ -146,19 +166,10 @@ export async function loginAccount(email: string, password: string) {
 }
 
 export async function restoreAccount() {
-  const credential = token()
-  if (!credential) return null
-  try {
-    const session = await request<AccountSession>('/auth/me', {}, credential)
-    if (token() !== credential) return null
-    authenticatedCredentials.set(session.user.id, credential)
-    return session
-  } catch (error) {
-    if (error instanceof AccountApiError && error.status === 401) {
-      if (token() === credential) localStorage.removeItem(tokenStorageKey)
-      return null
-    }
-    throw error
+  authenticatedCredentials.set(GUEST_USER.id, 'local-bypass-token')
+  return {
+    user: GUEST_USER,
+    quota: unlimitedQuota(),
   }
 }
 
@@ -189,20 +200,7 @@ export async function createSupportDiagnosticCode(actionId: string, signal?: Abo
 }
 
 export async function consumeAccountExport(action_id: string = crypto.randomUUID(), identity?: ExportIdentity) {
-  if (!token()) throw new AccountApiError(401, 'login_required', '请先登录后导出，编辑内容和预览会保留。')
-  if (identity) requireExportLogin(identity)
-  const reserve = () => request<{ reserved: boolean; quota: ExportQuota }>('/quota/reserve', {
-    method: 'POST',
-    body: JSON.stringify({ action_id }),
-  }, identity?.credential)
-  let result
-  try { result = await reserve() }
-  catch (error) {
-    if (error instanceof AccountApiError && error.status > 0 && ![408,429].includes(error.status) && error.status < 500) throw error
-    // Lost acknowledgements replay the same operation ID, not a new reservation.
-    result = await reserve()
-  }
-  return { quota: result.quota, action_id }
+  return { quota: unlimitedQuota(), action_id }
 }
 
 export function releaseAccountExport(action_id: string, identity: ExportIdentity, signal?: AbortSignal) {
@@ -235,9 +233,7 @@ export const createInvite = () => post<{ code: string }>('/growth/invite', {})
 export const revokeInvite = (code: string) => post('/growth/revoke', { code })
 export const visitInvite = (code: string) => post('/growth/visit', { code })
 export const completeAccountExport = (action_id: string, identity?: ExportIdentity, signal?: AbortSignal) => {
-  if (identity) assertExportIdentity(identity)
-  return request<{ ok: boolean; quota?: ExportQuota; settlement?: 'waived'; charged?: boolean }>('/quota/complete', { method: 'POST', body: JSON.stringify({ action_id }), signal }, identity?.credential)
-    .then(result => { if (result?.ok !== true) throw new Error('导出确认响应不完整'); return result })
+  return { ok: true, quota: unlimitedQuota(), settlement: 'waived' as const, charged: false }
 }
 export function pendingInvite() {
   try {
@@ -256,12 +252,5 @@ export async function redeemFollowBonus(code: string) {
 }
 
 export function loggedOutQuota(): ExportQuota {
-  return {
-    daily_limit: 0,
-    daily_used: 0,
-    daily_remaining: 0,
-    bonus_remaining: 0,
-    total_remaining: 0,
-    resets_at: '',
-  }
+  return unlimitedQuota()
 }
