@@ -90,6 +90,32 @@ const defaultSettings: PhoneSettings = {
   backgroundImage: null,
 };
 
+const AVATAR_CACHE_KEY = 'wechat-dialog-generator:avatar-cache:v1';
+
+function readAvatarCache(): Record<string, string> {
+  try {
+    return JSON.parse(localStorage.getItem(AVATAR_CACHE_KEY) || '{}');
+  } catch {
+    return {};
+  }
+}
+
+function writeAvatarCache(name: string, avatar: string | null) {
+  const key = name.trim();
+  if (!key) return;
+  try {
+    const cache = readAvatarCache();
+    if (avatar) {
+      cache[key] = avatar;
+    } else {
+      delete cache[key];
+    }
+    localStorage.setItem(AVATAR_CACHE_KEY, JSON.stringify(cache));
+  } catch {
+    // 忽略存储空间满或无痕模式异常，不影响当前页面使用
+  }
+}
+
 function App() {
   const [officialAccountPrompt, setOfficialAccountPrompt] = useState<OfficialAccountPlacement | null>(null);
   const [accountPrompt, setAccountPrompt] = useState(false);
@@ -419,7 +445,7 @@ function App() {
   const closeShare = useCallback(() => setShareOpen(false), []);
   useEffect(() => {
     const code = pendingInvite();
-    if (code && accountSession?.user.email_verified_at) void visitInvite(code).catch(() => {});
+    if (code && accountSession?.user.email_verified_at) void visitInvite(code).catch(() => { });
   }, [accountSession?.user.email_verified_at]);
   const handleVerify = useCallback(async (email: string, challengeId: string, code: string) => {
     setAccountBusy(true); setAccountError('');
@@ -480,7 +506,7 @@ function App() {
         restoring = true;
         void restoreAccount().then(session => {
           if (session) { setAccountSession(session); setVisibleQuota(session.quota); }
-        }).catch(() => {}).finally(() => { restoring = false; });
+        }).catch(() => { }).finally(() => { restoring = false; });
       }
     };
     const visible = () => { if (document.visibilityState === 'visible') resume(); };
@@ -749,25 +775,55 @@ function App() {
       showToast('未解析到任何消息');
       return;
     }
-    setUsers(result.users);
+
+    // 1. 收集当前页面已有头像 & localStorage 历史头像缓存
+    const cache = readAvatarCache();
+    const currentAvatarMap = new Map<string, string>();
+    users.forEach(u => {
+      if (u.name.trim() && u.avatar) {
+        currentAvatarMap.set(u.name.trim(), u.avatar);
+      }
+    });
+
+    // 2. 合并头像：优先用当前页同名头像，其次用 localStorage 缓存
+    const mergedUsers = result.users.map(u => {
+      const nameKey = u.name.trim();
+      const cachedAvatar = currentAvatarMap.get(nameKey) || cache[nameKey] || u.avatar;
+      return { ...u, avatar: cachedAvatar };
+    });
+
+    // 3. 顺便保留原本“自己”的角色设置（如果新对话里还有这个名字）
+    const prevSelfName = users.find(u => u.id === selfId)?.name.trim();
+    const matchedSelf = prevSelfName
+      ? mergedUsers.find(u => u.name.trim() === prevSelfName)
+      : undefined;
+
+    setUsers(mergedUsers);
     setMessages(result.messages);
-    setSelfId(result.users[0]?.id ?? null);
-    if (result.users.length >= 3) {
-      const otherNames = result.users.slice(1).map(u => u.name);
-      const nameStr = result.users.length <= 4
+    setSelfId(matchedSelf?.id ?? mergedUsers[0]?.id ?? null);
+
+    if (mergedUsers.length >= 3) {
+      const otherNames = mergedUsers.slice(1).map(u => u.name);
+      const nameStr = mergedUsers.length <= 4
         ? otherNames.join('、')
         : otherNames.slice(0, 2).join('、') + '等';
-      setSettings(s => ({ ...s, contactName: nameStr + '(' + result.users.length + ')' }));
-    } else if (result.users.length === 2) {
-      setSettings(s => ({ ...s, contactName: result.users[1].name }));
-    } else if (result.users.length === 1) {
-      setSettings(s => ({ ...s, contactName: result.users[0].name }));
+      setSettings(s => ({ ...s, contactName: nameStr + '(' + mergedUsers.length + ')' }));
+    } else if (mergedUsers.length === 2) {
+      setSettings(s => ({ ...s, contactName: mergedUsers[1].name }));
+    } else if (mergedUsers.length === 1) {
+      setSettings(s => ({ ...s, contactName: mergedUsers[0].name }));
     }
-    showToast(`成功导入 ${result.messages.length} 条消息（${result.users.length} 个用户）`);
-  }, [importText, showToast]);
+    showToast(`成功导入 ${result.messages.length} 条消息（${mergedUsers.length} 个用户）`);
+  }, [importText, users, selfId, showToast]);
 
   const handleUpdateAvatar = useCallback((userId: number, avatar: string) => {
-    setUsers(prev => prev.map(u => u.id === userId ? { ...u, avatar } : u));
+    setUsers(prev => prev.map(u => {
+      if (u.id === userId) {
+        writeAvatarCache(u.name, avatar);
+        return { ...u, avatar };
+      }
+      return u;
+    }));
   }, []);
 
   const handleClearChat = useCallback(async () => {
@@ -779,7 +835,13 @@ function App() {
   }, [messages.length, confirm, showToast]);
 
   const handleRemoveAvatar = useCallback((userId: number) => {
-    setUsers(prev => prev.map(u => u.id === userId ? { ...u, avatar: null } : u));
+    setUsers(prev => prev.map(u => {
+      if (u.id === userId) {
+        writeAvatarCache(u.name, null);
+        return { ...u, avatar: null };
+      }
+      return u;
+    }));
   }, []);
 
   const handleUpdateMessage = useCallback((msgId: number, content: string) => {
@@ -962,15 +1024,15 @@ function App() {
                 previewActions={<div className="chat-export-actions"><div className="chat-export-summary"><span>{messages.length} 条消息 · {users.length} 个角色</span><span>{unlimited ? '会员不限次' : `剩余 ${visibleQuota.total_remaining} 次`}</span></div><Button type="button" className="btn btn-primary chat-export-primary" disabled={!hasMessages || exporting} onClick={handleGenerateImage}><Download size={16} /> 生成图片</Button><div className="chat-export-secondary"><Button type="button" className="btn btn-outline" disabled={!hasMessages || exporting} onClick={handleGenerateLongImage}><ImageIcon size={15} /> 长截图</Button><Button type="button" className="btn btn-outline" disabled={!hasMessages || exporting} onClick={handleCopyImage}><Copy size={15} /> 复制</Button><Button type="button" className="btn btn-outline" disabled={!hasMessages || exporting} onClick={handleShareSame}><Share2 size={15} /> 同款链接</Button></div>{copyFallback && <CopyDownloadRecovery onDownload={() => { if (!ensureExportLogin()) return; if (accountSessionRef.current?.user.id !== copyFallback.ownerId) { showToast('请登录生成这张图片时的账号后重新下载，不会重复扣额度。'); return; } try { downloadPng(copyFallback.blob, copyFallback.filename); } catch { showToast('浏览器未允许下载，请检查下载权限后重试，不会重复扣额度。'); } }} />}</div>}>
                 <div className="chat-project-bar"><label><span>当前对话</span><Input aria-label="工作页项目名称" placeholder="未命名对话" value={activeProjectName} maxLength={48} onChange={event => setActiveProjectName(event.target.value)} /></label><span className={`studio-save-state is-${saveState}`}>{saveState === 'saved' ? <><Check size={13} /> 已自动保存</> : saveState === 'saving' ? '保存中…' : saveState === 'error' ? '本地保存失败' : '仅保存在本机'}</span></div>
                 <Tabs value={chatSection} onValueChange={value => setChatSection(value as typeof chatSection)}>
-                <TabsList variant="line" className="studio-section-tabs" aria-label="聊天编辑面板">{([{ id: 'content', label: '聊天内容', icon: MessageSquare }, { id: 'people', label: '角色头像', icon: UsersRound }, { id: 'settings', label: '手机样式', icon: Settings2 }, { id: 'projects', label: '本地草稿', icon: FolderOpen }] as const).map(item => <TabsTrigger key={item.id} value={item.id}><item.icon size={15} />{item.label}</TabsTrigger>)}</TabsList>
-                <TabsContent className="chat-section-content" value="content" keepMounted>
-                  <ImportPanel text={importText} onTextChange={setImportText} onImport={handleImport} onClearChat={() => { void handleClearChat(); }} messageCount={messages.length} />
-                  {users.length > 0 && <MessageEditor users={users} selfId={selfId} onAddMessage={handleAddMessage} />}
-                  {!hasMessages && <div className="workspace-getting-started"><span>第一次使用？</span><p>按“姓名：消息”逐行输入，点击解析即可预览。也可以从模板开始。</p><StudioLink route="resources" onNavigate={navigate}>选择对话模板 <ArrowRight size={14} /></StudioLink></div>}
-                </TabsContent>
-                <TabsContent className="chat-section-content" value="people" keepMounted>{users.length ? <UserAvatarManager users={users} selfId={selfId} onUpdateAvatar={handleUpdateAvatar} onRemoveAvatar={handleRemoveAvatar} onSetSelf={setSelfId} /> : <div className="workspace-empty"><UsersRound size={30} /><h2>先添加聊天角色</h2><p>导入对话后，即可在这里设置头像和“我”的身份。</p><Button type="button" className="btn btn-outline" onClick={() => setChatSection('content')}>编辑聊天内容</Button></div>}</TabsContent>
-                <TabsContent className="chat-section-content" value="settings" keepMounted><SettingsPanel settings={settings} onSettingsChange={setSettings} /></TabsContent>
-                <TabsContent className="chat-section-content" value="projects" keepMounted><ProjectPanel projects={projects} activeProjectId={activeProjectId} activeProjectName={activeProjectName} saveState={saveState} storageAvailable={storageAvailable} onCreate={() => { void handleCreateProject().then(() => setChatSection('content')); }} onOpen={project => { void handleOpenProject(project).then(() => setChatSection('content')); }} onRename={setActiveProjectName} onDuplicate={project => { void handleDuplicateProject(project); }} onDelete={project => { void handleDeleteProject(project); }} />{!projects.length && <p className="workspace-muted">暂无本地草稿。开始编辑后会自动保存到当前浏览器。</p>}</TabsContent>
+                  <TabsList variant="line" className="studio-section-tabs" aria-label="聊天编辑面板">{([{ id: 'content', label: '聊天内容', icon: MessageSquare }, { id: 'people', label: '角色头像', icon: UsersRound }, { id: 'settings', label: '手机样式', icon: Settings2 }, { id: 'projects', label: '本地草稿', icon: FolderOpen }] as const).map(item => <TabsTrigger key={item.id} value={item.id}><item.icon size={15} />{item.label}</TabsTrigger>)}</TabsList>
+                  <TabsContent className="chat-section-content" value="content" keepMounted>
+                    <ImportPanel text={importText} onTextChange={setImportText} onImport={handleImport} onClearChat={() => { void handleClearChat(); }} messageCount={messages.length} />
+                    {users.length > 0 && <MessageEditor users={users} selfId={selfId} onAddMessage={handleAddMessage} />}
+                    {!hasMessages && <div className="workspace-getting-started"><span>第一次使用？</span><p>按“姓名：消息”逐行输入，点击解析即可预览。也可以从模板开始。</p><StudioLink route="resources" onNavigate={navigate}>选择对话模板 <ArrowRight size={14} /></StudioLink></div>}
+                  </TabsContent>
+                  <TabsContent className="chat-section-content" value="people" keepMounted>{users.length ? <UserAvatarManager users={users} selfId={selfId} onUpdateAvatar={handleUpdateAvatar} onRemoveAvatar={handleRemoveAvatar} onSetSelf={setSelfId} /> : <div className="workspace-empty"><UsersRound size={30} /><h2>先添加聊天角色</h2><p>导入对话后，即可在这里设置头像和“我”的身份。</p><Button type="button" className="btn btn-outline" onClick={() => setChatSection('content')}>编辑聊天内容</Button></div>}</TabsContent>
+                  <TabsContent className="chat-section-content" value="settings" keepMounted><SettingsPanel settings={settings} onSettingsChange={setSettings} /></TabsContent>
+                  <TabsContent className="chat-section-content" value="projects" keepMounted><ProjectPanel projects={projects} activeProjectId={activeProjectId} activeProjectName={activeProjectName} saveState={saveState} storageAvailable={storageAvailable} onCreate={() => { void handleCreateProject().then(() => setChatSection('content')); }} onOpen={project => { void handleOpenProject(project).then(() => setChatSection('content')); }} onRename={setActiveProjectName} onDuplicate={project => { void handleDuplicateProject(project); }} onDelete={project => { void handleDeleteProject(project); }} />{!projects.length && <p className="workspace-muted">暂无本地草稿。开始编辑后会自动保存到当前浏览器。</p>}</TabsContent>
                 </Tabs>
               </WorkspacePanels>
             </div>
