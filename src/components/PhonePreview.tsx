@@ -228,11 +228,7 @@ export function PhonePreview({ users, messages, settings, selfId, phoneRef, onUp
                   </div>
                   {/* 输入框 */}
                   <div className="wc-input-box">
-                    <svg className="wc-input-mic" viewBox="0 0 48 48" fill="none" stroke="#999" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-                      <path d="M19 20v9a5 5 0 0 0 10 0v-9a5 5 0 0 0-10 0z" />
-                      <path d="M14 28c0 5.5 4.5 10 10 10s10-4.5 10-10" />
-                      <line x1="24" y1="38" x2="24" y2="42" />
-                    </svg>
+                    <span>可按住 转文字</span>
                   </div>
                   {/* 表情按钮 */}
                   <div className="wc-bottom-icon">
