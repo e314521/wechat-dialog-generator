@@ -21,6 +21,9 @@ export interface ChatMessage {
 
 export interface PhoneSettings {
   platform: 'ios' | 'android';
+  wechatVersion?: 'v8' | 'v7'; 
+  exportWidth?: number;
+  exportHeight?: number;
   time: string;
   signal: number;
   secondarySignal: number;
@@ -33,6 +36,5 @@ export interface PhoneSettings {
   otherBubbleColor: string;
   backgroundColor: string;
   backgroundImage: string | null;
-  exportWidth?: number;
-  exportHeight?: number;
+  
 }

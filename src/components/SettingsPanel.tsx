@@ -52,6 +52,19 @@ export function SettingsPanel({ settings, onSettingsChange, disabled = false }: 
       <div className="s-card-body">
         <div className="form-grid">
           <div className="form-item">
+            <label className="form-label" htmlFor={`${fieldId}-wx-ver`}>微信版本</label>
+            <SelectField
+              id={`${fieldId}-wx-ver`}
+              disabled={disabled}
+              value={settings.wechatVersion || 'v8'}
+              onValueChange={val => update({ wechatVersion: val as 'v8' | 'v7' })}
+              options={[
+                { value: 'v8', label: '微信 8.0（现代扁平版）' },
+                { value: 'v7', label: '微信 7.0（经典旧版）' },
+              ]}
+            />
+          </div>
+          <div className="form-item">
             <label className="form-label" htmlFor={`${fieldId}-width`}>
               导出分辨率（宽 × 高 px）
             </label>

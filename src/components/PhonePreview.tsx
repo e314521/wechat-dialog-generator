@@ -153,7 +153,7 @@ function ChatBubble({ msg, messageNumber, user, userIndex, isSelf, isGroup, self
 export function PhonePreview({ users, messages, settings, selfId, phoneRef, onUpdateMessage }: PhonePreviewProps) {
   const targetW = settings.exportWidth || 1125;
   const targetH = settings.exportHeight || 2436;
-  const logicalHeight = Math.round((1125 * targetH) / targetW);
+  const logicalHeight = targetH;
   //const previewHeight = Math.round((375 * targetH) / targetW);
   const bodyRef = useRef<HTMLDivElement | null>(null);
   const [imageErrors, setImageErrors] = useState<Record<number, { source: string; error?: string }>>({});
@@ -172,12 +172,13 @@ export function PhonePreview({ users, messages, settings, selfId, phoneRef, onUp
   }, [messages]);
 
   const isGroup = users.length > 2;
+  const wechatVersion = settings.wechatVersion || 'v8';
 
   return (
     <>{blockedImages.length > 0 && <div className="wc-resource-notice" role="alert"><p>第 {blockedImages.map(image => image.number).join('、')} 条消息的外链图片未通过导出检查。请上传原图后导出，本次未扣额度。</p>{onUpdateMessage && blockedImages.map(image => <Button key={image.id} size="sm" variant="outline" onClick={() => bodyRef.current?.querySelector<HTMLInputElement>(`[data-message-id="${image.id}"] input[type="file"]`)?.click()}>上传第 {image.number} 条原图</Button>)}</div>}<div className="wc-phone-scale-wrap">
       <div className="wc-phone-wrap" style={{ height: 'auto', aspectRatio: `${targetW} / ${targetH}` }}>
         <div className="wc-phone-content">
-          <div className={`wc-phone wc-phone-${settings.platform}`} ref={phoneRef} style={{ height: `${logicalHeight}px` }}>
+          <div className={`wc-phone wc-phone-${settings.platform} wc-ver-${wechatVersion}`} ref={phoneRef} style={{ height: `${logicalHeight}px` }}>
             <div className="wc-phone-top">
               <WechatPhoneHeader settings={settings} />
             </div>
@@ -228,8 +229,16 @@ export function PhonePreview({ users, messages, settings, selfId, phoneRef, onUp
                   </div>
                   {/* 输入框 */}
                   <div className="wc-input-box">
-                    <span>可按住 转文字</span>
-                  </div>
+  {wechatVersion === 'v8' ? (
+    <span>可按住 转文字</span>
+  ) : (
+    <svg className="wc-input-mic" viewBox="0 0 48 48" fill="none" stroke="#999" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M19 20v9a5 5 0 0 0 10 0v-9a5 5 0 0 0-10 0z" />
+      <path d="M14 28c0 5.5 4.5 10 10 10s10-4.5 10-10" />
+      <line x1="24" y1="38" x2="24" y2="42" />
+    </svg>
+  )}
+</div>
                   {/* 表情按钮 */}
                   <div className="wc-bottom-icon">
                     <img src={phoneChrome['wechat-bottom-icon2.png']} alt="表情" />

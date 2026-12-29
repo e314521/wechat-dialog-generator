@@ -22,8 +22,8 @@
   transform-origin: 0 0;
 }
 .wc-phone {
-  width: 1125px;
-  height: 2436px;
+  width: var(--export-w, 1125px);
+  height: var(--export-h, 2436px);
   background: #ededed;
   position: relative;
   font-size: 36px;
@@ -656,20 +656,3 @@
 .wc-resource-notice p { margin: 0 0 6px; }
 .wc-resource-notice button { margin: 0 6px 4px 0; }
 
-
-.wc-bottom-chat {
-  height: 159px;
-}
-.wc-input-box {
-  height: 112px;
-  border-radius: 12px;
-  justify-content: center;
-  padding-right: 0;
-}
-.wc-input-box span {
-  font-size: 44px;
-  color: rgba(0, 0, 0, 0.3);
-}
-.wc-home-indicator {
-  height: 46px;
-}

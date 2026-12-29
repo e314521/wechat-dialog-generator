@@ -1,7 +1,8 @@
 import { SegmentedControl } from './ui/controls'
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { isValidElement, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { Eye, PencilLine, Smartphone } from 'lucide-react'
 import './Workspace.css'
+import type {PhoneSettings} from '@/types';
 
 interface WorkspacePanelsProps {
   children: ReactNode
@@ -12,10 +13,15 @@ interface WorkspacePanelsProps {
 }
 
 /** Shared editor/preview layout. Only the editor scrolls; export actions stay in reach. */
-export function WorkspacePanels({ children, preview, previewActions, previewTitle = '实时预览', previewDescription = '画面随编辑更新，导出保留原始清晰度' }: WorkspacePanelsProps) {
+export function WorkspacePanels({ children, preview, previewActions, previewTitle = '实时预览', previewDescription = '画面随编辑更新，导出保留原始清晰度',}: WorkspacePanelsProps) {
   const [view, setView] = useState<'edit' | 'preview'>('edit')
   const [phoneWidth, setPhoneWidth] = useState(300)
   const bodyRef = useRef<HTMLDivElement>(null)
+  const settings = isValidElement<{ settings?: PhoneSettings }>(preview)
+  ? preview.props.settings
+  : undefined
+  const targetW = settings?.exportWidth || 1125;
+  const targetH = settings?.exportHeight || 2436;
   useEffect(() => {
     const node = bodyRef.current
     if (!node) return
@@ -23,7 +29,7 @@ export function WorkspacePanels({ children, preview, previewActions, previewTitl
       if (entry.contentRect.width < 1) return
       const { width, height } = entry.contentRect
       // ResizeObserver contentRect already excludes padding. Fit the full phone without shrinking exports.
-      setPhoneWidth(Math.min(340, width, Math.max(160, height * 1125 / 2436)))
+      setPhoneWidth(Math.min(340, width, Math.max(160, height * targetW / targetH)))
     })
     observer.observe(node)
     return () => observer.disconnect()
@@ -33,7 +39,7 @@ export function WorkspacePanels({ children, preview, previewActions, previewTitl
     <section className="workspace-editor-scroll" aria-label="内容编辑区" tabIndex={0}>{children}</section>
     <aside className="workspace-preview" aria-label="固定预览区">
       <header className="workspace-preview-header"><div><Smartphone size={16} /><h2>{previewTitle}</h2></div><p>{previewDescription}</p></header>
-      <div className="workspace-preview-body" ref={bodyRef} style={{ '--workspace-phone-width': `${phoneWidth}px`, '--workspace-phone-scale': phoneWidth / 1125 } as CSSProperties}>{preview}</div>
+      <div className="workspace-preview-body" ref={bodyRef} style={{ '--workspace-phone-width': `${phoneWidth}px`, '--workspace-phone-scale': phoneWidth / targetW,'--export-w': `${targetW}px` ,'--export-h': `${targetH}px`} as CSSProperties}>{preview}</div>
       {previewActions && <footer className="workspace-preview-actions">{previewActions}</footer>}
     </aside>
   </div>
