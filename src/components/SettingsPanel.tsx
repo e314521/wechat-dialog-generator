@@ -52,9 +52,79 @@ export function SettingsPanel({ settings, onSettingsChange, disabled = false }: 
       <div className="s-card-body">
         <div className="form-grid">
           <div className="form-item">
+            <label className="form-label" htmlFor={`${fieldId}-width`}>
+              导出分辨率（宽 × 高 px）
+            </label>
+            <div style={{ display: 'flex', gap: 6, alignItems: 'center', width: '100%' }}>
+              <Input
+                id={`${fieldId}-width`}
+                disabled={disabled}
+                type="number"
+                min={360}
+                max={4320}
+                aria-label="导出宽度"
+                value={settings.exportWidth ?? 1125}
+                onChange={(e) => {
+                  const val = parseInt(e.target.value, 10);
+                  if (!Number.isNaN(val)) update({ exportWidth: val });
+                }}
+                onBlur={(e) => {
+                  const val = Math.min(4320, Math.max(360, parseInt(e.target.value, 10) || 1125));
+                  update({ exportWidth: val });
+                }}
+                style={{ width: 78, flexShrink: 0, padding: '0 8px' }}
+              />
+              <span style={{ color: '#8c9b92', fontSize: 13, flexShrink: 0 }}>×</span>
+              <Input
+                disabled={disabled}
+                type="number"
+                min={640}
+                max={9600}
+                aria-label="导出高度"
+                value={settings.exportHeight ?? 2436}
+                onChange={(e) => {
+                  const val = parseInt(e.target.value, 10);
+                  if (!Number.isNaN(val)) update({ exportHeight: val });
+                }}
+                onBlur={(e) => {
+                  const val = Math.min(9600, Math.max(640, parseInt(e.target.value, 10) || 2436));
+                  update({ exportHeight: val });
+                }}
+                style={{ width: 78, flexShrink: 0, padding: '0 8px' }}
+              />
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <SelectField
+                  disabled={disabled}
+                  value={
+                    ['1125x2436', '1179x2556', '1290x2796', '1080x2400', '1080x1920'].includes(
+                      `${settings.exportWidth ?? 1125}x${settings.exportHeight ?? 2436}`
+                    )
+                      ? `${settings.exportWidth ?? 1125}x${settings.exportHeight ?? 2436}`
+                      : 'custom'
+                  }
+                  onValueChange={(val) => {
+                    if (val === 'custom') return;
+                    const [w, h] = val.split('x').map(Number);
+                    if (w && h) update({ exportWidth: w, exportHeight: h });
+                  }}
+                  options={[
+                    { value: '1125x2436', label: 'iPhone 11 Pro' },
+                    { value: '1179x2556', label: 'iPhone 15/16 Pro' },
+                    { value: '1290x2796', label: 'iPhone Pro Max' },
+                    { value: '1080x2400', label: '安卓 20:9' },
+                    { value: '1080x1920', label: '标准 16:9' },
+                    { value: 'custom', label: '自定义' },
+                  ]}
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="form-item">
             <label className="form-label" htmlFor={`${fieldId}-platform`}>系统样式</label>
             <SelectField id={`${fieldId}-platform`} disabled={disabled} value={settings.platform} onValueChange={platform => update({ platform: platform as PhoneSettings['platform'] })} options={[{ value: 'ios', label: 'iOS' }, { value: 'android', label: 'Android（Google）' }]} />
           </div>
+
           <div className="form-item">
             <label className="form-label" htmlFor={`${fieldId}-time`}>手机时间</label>
             <TimeField id={`${fieldId}-time`} disabled={disabled} aria-label="手机时间" value={settings.time} onValueChange={time => update({ time })} />
@@ -125,6 +195,8 @@ export function SettingsPanel({ settings, onSettingsChange, disabled = false }: 
             <small className="form-help">背景仅保存在当前浏览器，截图和长截图都会保留；分享链接不会携带本地图片。</small>
             {backgroundError && <small className="form-error" role="alert">{backgroundError}</small>}
           </div>
+
+
         </div>
       </div>
     </div>

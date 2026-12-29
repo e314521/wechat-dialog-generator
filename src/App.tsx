@@ -88,6 +88,8 @@ const defaultSettings: PhoneSettings = {
   otherBubbleColor: '#ffffff',
   backgroundColor: '#ededed',
   backgroundImage: null,
+  exportWidth: 1125,
+  exportHeight: 2436,
 };
 
 const AVATAR_CACHE_KEY = 'wechat-dialog-generator:avatar-cache:v1';
@@ -856,8 +858,8 @@ function App() {
   }, []);
 
   const capturePhone = useCallback(async (longshot = false) => {
-    return phoneRef.current ? captureChatPhone(phoneRef.current, longshot) : null;
-  }, []);
+    return phoneRef.current ? captureChatPhone(phoneRef.current, longshot, settings) : null;
+  }, [settings]);
 
   const handleGenerateImage = useCallback(async () => {
     if (!phoneRef.current || exportBusy.current) return;
