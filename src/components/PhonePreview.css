@@ -603,9 +603,12 @@
   padding: 0 24px;
   gap: 18px;
 }
-.wc-bottom-icon {
-  width: 78px;
-  height: 78px;
+.wc-bottom-icon,
+.wc-bottom-icon-1,
+.wc-bottom-icon-2,
+.wc-bottom-icon-3 {
+  width: 86px;
+  height: 86px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -613,8 +616,6 @@
 }
 .wc-bottom-icon svg,
 .wc-bottom-icon img {
-  width: 72px;
-  height: 72px;
   object-fit: contain;
 }
 .wc-input-box {
@@ -656,3 +657,126 @@
 .wc-resource-notice p { margin: 0 0 6px; }
 .wc-resource-notice button { margin: 0 6px 4px 0; }
 
+.wc-ver-v8 .wc-input-box {
+  
+  height: 108px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 18px;
+  justify-content: center;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+.wc-ver-v8 .wc-input-box span {
+  font-size: 44px;
+  color: rgba(0, 0, 0, 0.3);
+}
+
+/*
+.wc-ver-v8 .wc-bottom {
+  height: 197px;
+}
+.wc-ver-v8 .wc-bottom-chat {
+  height: 153px;
+}
+.wc-ver-v8 .wc-bottom-inner {
+    padding: 0px;
+    gap: 20px;
+}
+
+.wc-ver-v8 .wc-bottom-icon {
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wc-ver-v8 .wc-bottom-icon-add{
+  width: 130px;
+  height: 108px;
+  padding: 0 22px;
+}
+.wc-ver-v8 .wc-bottom-icon svg,
+.wc-ver-v8 .wc-bottom-icon img {
+  width: 73px;
+  height: 73px;
+  object-fit: contain;
+}
+
+
+.wc-ver-v8 .wc-input-box {
+  
+  height: 108px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 18px;
+  justify-content: center;
+  padding-right: 0;
+  box-sizing: border-box;
+}
+.wc-ver-v8 .wc-input-box span {
+  font-size: 44px;
+  color: rgba(0, 0, 0, 0.3);
+}
+
+
+.wc-ver-v8 .wc-home-indicator {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wc-ver-v8 .wc-home-indicator i {
+  display: block;
+  width: 418px;
+  height: 11px;
+  background: #3d3d3d; 
+  border-radius: 6px;
+  margin-top: 0px;
+  border: 1px solid #808080;
+
+
+}
+*/
+/*
+
+
+.wc-ver-v8 .wc-dialog {
+    margin-bottom: 0px;
+    padding-bottom: 32px;
+}
+.wc-ver-v8 .wc-chat-body {
+    bottom: 205px;
+}
+.wc-ver-v8 .wc-chat-content {
+    padding: 0px 36px 0px 36px;
+}
+
+.wc-ver-v8 .wc-bubble {
+    font-size: 46px;
+    padding: 22px 32px 22px 46px;
+}
+
+
+
+.wc-ver-v8 .wc-face {
+  width: 112px;
+  height: 112px;
+  background: #00000000;
+  border-radius: 0px;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+
+
+}
+
+.wc-ver-v8 .wc-face img {
+    width: 108px;
+    height: 108px;
+    border-radius: 14px;
+}
+*/

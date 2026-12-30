@@ -224,7 +224,7 @@ export function PhonePreview({ users, messages, settings, selfId, phoneRef, onUp
               <div className="wc-bottom-chat">
                 <div className="wc-bottom-inner">
                   {/* 语音按钮 */}
-                  <div className="wc-bottom-icon">
+                  <div className="wc-bottom-icon-1">
                     <img src={phoneChrome['wechat-bottom-icon1.png']} alt="语音" />
                   </div>
                   {/* 输入框 */}
@@ -240,11 +240,11 @@ export function PhonePreview({ users, messages, settings, selfId, phoneRef, onUp
   )}
 </div>
                   {/* 表情按钮 */}
-                  <div className="wc-bottom-icon">
+                  <div className="wc-bottom-icon-2">
                     <img src={phoneChrome['wechat-bottom-icon2.png']} alt="表情" />
                   </div>
                   {/* 加号按钮 */}
-                  <div className="wc-bottom-icon">
+                  <div className="wc-bottom-icon-3">
                     <img src={phoneChrome['wechat-bottom-icon3.png']} alt="加号" />
                   </div>
                 </div>
