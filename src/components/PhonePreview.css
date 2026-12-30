@@ -30,6 +30,8 @@
   overflow: hidden;
   scrollbar-width: none;
   -ms-overflow-style: none;
+  display: flex;
+  flex-direction: column;
 }
 .wc-phone::-webkit-scrollbar { width: 0; display: none; }
 
@@ -301,13 +303,12 @@
   font-style: normal;
 }
 
+
 /* Chat body */
 .wc-chat-body {
-  position: absolute;
-  top: 264px;
-  bottom: 269px;
-  left: 0;
-  right: 0;
+  position: relative;
+  flex: 1;
+  min-height: 0;
   overflow-y: scroll;
   -webkit-overflow-scrolling: touch;
   background-color: #ededed;
@@ -588,8 +589,8 @@
 /* Bottom */
 .wc-bottom {
   background: #f6f6f6;
-  position: absolute;
-  bottom: 0;
+  position: relative;
+  flex-shrink: 0;
   width: 100%;
 }
 .wc-bottom-chat {
