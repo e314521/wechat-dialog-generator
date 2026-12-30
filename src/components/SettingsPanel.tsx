@@ -53,7 +53,7 @@ export function SettingsPanel({ settings, onSettingsChange, disabled = false }: 
         <div className="form-grid">
           <div className="form-item">
             <label className="form-label" htmlFor={`${fieldId}-platform`}>系统样式</label>
-            <SelectField id={`${fieldId}-platform`} disabled={disabled} value={settings.platform} onValueChange={platform => update({ platform: platform as PhoneSettings['platform'] })} options={[{ value: 'ios', label: 'iOS' }, { value: 'android', label: 'Android（Google）' }]} />
+            <SelectField id={`${fieldId}-platform`} disabled={disabled} value={settings.platform} onValueChange={platform => update({ platform: platform as PhoneSettings['platform'] })} options={[{ value: 'ios', label: 'iOS' }, { value: 'android', label: 'Android（Google）' }, { value: 'xiaomi13', label: 'Xiaomi 13 (MIUI)' }]} />
           </div>
           <div className="form-item">
             <label className="form-label" htmlFor={`${fieldId}-time`}>手机时间</label>

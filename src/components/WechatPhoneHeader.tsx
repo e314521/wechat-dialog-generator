@@ -40,10 +40,11 @@ function AndroidBatteryIcon({ level }: { level: number }) {
 }
 
 export function WechatPhoneHeader({ settings, title, variant = 'chat', rightAction = 'dots' }: WechatPhoneHeaderProps) {
+  const isAndroid = settings.platform === 'android' || settings.platform === 'xiaomi13';
   return <div className={`wechat-shared-header is-${variant} is-${settings.platform}`}>
     <div className="wc-status-bar">
       <div className="wc-time">{settings.time}</div>
-      <div className="wc-status-icons">{settings.platform === 'ios' ? <><div className="wc-signal-group"><SignalIcon bars={settings.signal} secondaryBars={settings.secondarySignal} dual={settings.simMode === 'dual'} />{settings.wifiEnabled && <WifiIcon />}</div><div className="wc-battery-wrap" style={{ backgroundImage: `url(${import.meta.env.BASE_URL}ios-battery-dark.png)` }}><span className="wc-battery-level" aria-label={`电量 ${settings.battery}%`}><i style={{ width: `${settings.battery}%` }} /></span></div></> : <><div className="wc-android-signal-group"><AndroidSignalIcon bars={settings.signal} />{settings.simMode === 'dual' && <AndroidSignalIcon bars={settings.secondarySignal} />}</div>{settings.wifiEnabled && <AndroidWifiIcon />}<AndroidBatteryIcon level={settings.battery} /></>}</div>
+      <div className="wc-status-icons">{!isAndroid ? <><div className="wc-signal-group"><SignalIcon bars={settings.signal} secondaryBars={settings.secondarySignal} dual={settings.simMode === 'dual'} />{settings.wifiEnabled && <WifiIcon />}</div><div className="wc-battery-wrap" style={{ backgroundImage: `url(${import.meta.env.BASE_URL}ios-battery-dark.png)` }}><span className="wc-battery-level" aria-label={`电量 ${settings.battery}%`}><i style={{ width: `${settings.battery}%` }} /></span></div></> : <><div className="wc-android-signal-group"><AndroidSignalIcon bars={settings.signal} />{settings.simMode === 'dual' && <AndroidSignalIcon bars={settings.secondarySignal} />}</div>{settings.wifiEnabled && <AndroidWifiIcon />}<AndroidBatteryIcon level={settings.battery} /></>}</div>
     </div>
     <div className="wc-nav">
       <div className="wc-nav-left"><svg width="27" height="52" viewBox="0 0 27 52" fill="none"><path d="M25 2L3 26l22 24" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" /></svg>{variant === 'chat' && settings.unreadCount > 0 && <span className="wc-nav-badge">{settings.unreadCount}</span>}</div>

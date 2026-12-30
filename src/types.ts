@@ -20,7 +20,7 @@ export interface ChatMessage {
 }
 
 export interface PhoneSettings {
-  platform: 'ios' | 'android';
+  platform: 'ios' | 'android' | 'xiaomi13';
   time: string;
   signal: number;
   secondarySignal: number;
