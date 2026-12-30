@@ -169,7 +169,7 @@ export function PhonePreview({ users, messages, settings, selfId, phoneRef, onUp
 
   return (
     <>{blockedImages.length > 0 && <div className="wc-resource-notice" role="alert"><p>第 {blockedImages.map(image => image.number).join('、')} 条消息的外链图片未通过导出检查。请上传原图后导出，本次未扣额度。</p>{onUpdateMessage && blockedImages.map(image => <Button key={image.id} size="sm" variant="outline" onClick={() => bodyRef.current?.querySelector<HTMLInputElement>(`[data-message-id="${image.id}"] input[type="file"]`)?.click()}>上传第 {image.number} 条原图</Button>)}</div>}<div className="wc-phone-scale-wrap">
-      <div className="wc-phone-wrap">
+      <div className="wc-phone-wrap" style={{ '--wc-phone-width': `${settings.exportWidth || 1125}px`, '--wc-phone-height': `${settings.exportHeight || 2436}px` } as React.CSSProperties}>
         <div className="wc-phone-content">
           <div className={`wc-phone wc-phone-${settings.platform}`} ref={phoneRef}>
             <div className="wc-phone-top">

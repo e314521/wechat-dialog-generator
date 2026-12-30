@@ -74,6 +74,8 @@ function sanitizeSettings(value: unknown): PhoneSettings {
     backgroundColor: color(settings.backgroundColor, '#ededed'),
     // Uploaded background images stay local, just like avatars and message images.
     backgroundImage: null,
+    exportWidth: boundedNumber(settings.exportWidth, 1125, 300, 4096),
+    exportHeight: boundedNumber(settings.exportHeight, 2436, 300, 16000),
   }
 }
 

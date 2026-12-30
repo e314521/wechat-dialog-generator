@@ -2,7 +2,7 @@ import { renderChatCanvas } from './capture-render';
 import { renderFailure } from './export-diagnostics';
 
 // Shared by the existing single-chat editor and batch exports.
-export async function captureChatPhone(phone: HTMLDivElement, longshot = false): Promise<HTMLCanvasElement | null> {
+export async function captureChatPhone(phone: HTMLDivElement, longshot = false, customWidth = 1125, customHeight = 2436): Promise<HTMLCanvasElement | null> {
     const content = phone.closest('.wc-phone-content') as HTMLElement | null;
     const wrap = phone.closest('.wc-phone-wrap') as HTMLElement | null;
     const scaleWrap = phone.closest('.wc-phone-scale-wrap') as HTMLElement | null;
@@ -24,10 +24,13 @@ export async function captureChatPhone(phone: HTMLDivElement, longshot = false):
     const scrollTop = chatBody?.scrollTop ?? 0;
     const savedContentMargin = chatContent?.style.marginTop ?? '';
 
+    const wStr = `${customWidth}px`;
+    const hStr = `${customHeight}px`;
+
     // 移除缩放，展开至原始尺寸
     content.style.transform = 'none';
-    wrap.style.width = '1125px';
-    wrap.style.height = '2436px';
+    wrap.style.width = wStr;
+    wrap.style.height = hStr;
     wrap.style.overflow = 'hidden';
     wrap.style.borderRadius = '0';
     wrap.style.boxShadow = 'none';
@@ -35,8 +38,8 @@ export async function captureChatPhone(phone: HTMLDivElement, longshot = false):
       scaleWrap.style.position = 'fixed';
       scaleWrap.style.top = '0';
       scaleWrap.style.left = '-9999px';
-      scaleWrap.style.width = '1125px';
-      scaleWrap.style.height = '2436px';
+      scaleWrap.style.width = wStr;
+      scaleWrap.style.height = hStr;
     }
 
     // 普通截图：用 margin-top 偏移模拟当前滚动位置（html-to-image 克隆会丢失 scrollTop）
@@ -64,21 +67,21 @@ export async function captureChatPhone(phone: HTMLDivElement, longshot = false):
         // A long export expands beyond one phone screen; it must never shrink
         // a short conversation into a squat thumbnail with oversized chrome.
         const top = phone.querySelector('.wc-phone-top') as HTMLElement | null;
-        chatBody.style.minHeight = `${Math.max(0, 2436 - (top?.offsetHeight ?? 0) - bottom.offsetHeight)}px`;
+        chatBody.style.minHeight = `${Math.max(0, customHeight - (top?.offsetHeight ?? 0) - bottom.offsetHeight)}px`;
       }
     }
 
     // 等待浏览器重新布局
     await new Promise(r => setTimeout(r, 50));
-    const totalH = longshot ? phone.scrollHeight : 2436;
+    const totalH = longshot ? phone.scrollHeight : customHeight;
 
     let canvas: HTMLCanvasElement | null = null;
     try {
       if (totalH > 16000) throw new Error('对话过长，请拆分为多组后导出（单图最高 16000 像素）。');
-      canvas = await renderChatCanvas(phone,1125,totalH);
+      canvas = await renderChatCanvas(phone, customWidth, totalH);
     } catch (error) {
       const failure = renderFailure(error);
-      failure.captureInfo = { ...failure.captureInfo, capture_size: totalH > 16000 ? 'over_limit' : totalH > 2436 ? 'long' : 'phone' };
+      failure.captureInfo = { ...failure.captureInfo, capture_size: totalH > 16000 ? 'over_limit' : totalH > customHeight ? 'long' : 'phone' };
       throw failure;
     } finally {
       // 还原所有样式

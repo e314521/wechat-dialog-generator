@@ -16,7 +16,7 @@ function color(value:string){const c=document.createElement('canvas');c.width=c.
 const red=color('#ff0000'),blue=color('#0000ff')
 function node(source:string){const host=document.createElement('div');host.style.cssText='width:100px;height:100px;display:block;';const image=document.createElement('img');image.style.cssText='display:block;width:100px;height:100px;';image.src=source;host.append(image);fixtures.append(host);return host}
 function display(canvas:HTMLCanvasElement,label:string){const figure=document.createElement('figure'),h=document.createElement('h2');h.textContent=label;figure.append(h);canvas.style.cssText='width:180px;height:auto;display:block;border:1px solid #ddd;';figure.append(canvas);previews.append(figure)}
-const settings:PhoneSettings={platform:'ios',time:'12:02',signal:4,secondarySignal:3,simMode:'single',wifiEnabled:true,battery:60,contactName:'导出回归示例',unreadCount:1,selfBubbleColor:'#95ec69',otherBubbleColor:'#fff',backgroundColor:'#ededed',backgroundImage:null}
+const settings:PhoneSettings={platform:'ios',time:'12:02',signal:4,secondarySignal:3,simMode:'single',wifiEnabled:true,battery:60,contactName:'导出回归示例',unreadCount:1,selfBubbleColor:'#95ec69',otherBubbleColor:'#fff',backgroundColor:'#ededed',backgroundImage:null,exportWidth:1125,exportHeight:2436}
 document.querySelector<HTMLButtonElement>('#run')!.onclick=async()=>{
  const button=document.querySelector<HTMLButtonElement>('#run')!;button.disabled=true;result.textContent='运行中';const reports:unknown[]=[]
  try {

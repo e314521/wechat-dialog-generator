@@ -88,6 +88,8 @@ const defaultSettings: PhoneSettings = {
   otherBubbleColor: '#ffffff',
   backgroundColor: '#ededed',
   backgroundImage: null,
+  exportWidth: 1125,
+  exportHeight: 2436,
 };
 
 const AVATAR_CACHE_KEY = 'wechat-dialog-generator:avatar-cache:v1';
@@ -856,8 +858,8 @@ function App() {
   }, []);
 
   const capturePhone = useCallback(async (longshot = false) => {
-    return phoneRef.current ? captureChatPhone(phoneRef.current, longshot) : null;
-  }, []);
+    return phoneRef.current ? captureChatPhone(phoneRef.current, longshot, settings.exportWidth || 1125, settings.exportHeight || 2436) : null;
+  }, [settings.exportWidth, settings.exportHeight]);
 
   const handleGenerateImage = useCallback(async () => {
     if (!phoneRef.current || exportBusy.current) return;
@@ -1020,7 +1022,7 @@ function App() {
               void trackProductEvent('image_exported', { action_id: id, capture_mode: 'standard', tool: 'batch' });
             }} /></div>
             <div className="studio-tool-page" hidden={route !== 'chat'} id="editor" ref={editorRef}>
-              <WorkspacePanels previewTitle="聊天效果预览" previewDescription="可滚动查看消息 · 导出宽度 1125px" preview={<PhonePreview users={users} messages={messages} settings={settings} selfId={selfId} phoneRef={phoneRef} onUpdateMessage={handleUpdateMessage} />}
+              <WorkspacePanels previewTitle="聊天效果预览" previewDescription={`可滚动查看消息 · 导出宽度 ${settings.exportWidth || 1125}px`} preview={<PhonePreview users={users} messages={messages} settings={settings} selfId={selfId} phoneRef={phoneRef} onUpdateMessage={handleUpdateMessage} />}
                 previewActions={<div className="chat-export-actions"><div className="chat-export-summary"><span>{messages.length} 条消息 · {users.length} 个角色</span><span>{unlimited ? '会员不限次' : `剩余 ${visibleQuota.total_remaining} 次`}</span></div><Button type="button" className="btn btn-primary chat-export-primary" disabled={!hasMessages || exporting} onClick={handleGenerateImage}><Download size={16} /> 生成图片</Button><div className="chat-export-secondary"><Button type="button" className="btn btn-outline" disabled={!hasMessages || exporting} onClick={handleGenerateLongImage}><ImageIcon size={15} /> 长截图</Button><Button type="button" className="btn btn-outline" disabled={!hasMessages || exporting} onClick={handleCopyImage}><Copy size={15} /> 复制</Button><Button type="button" className="btn btn-outline" disabled={!hasMessages || exporting} onClick={handleShareSame}><Share2 size={15} /> 同款链接</Button></div>{copyFallback && <CopyDownloadRecovery onDownload={() => { if (!ensureExportLogin()) return; if (accountSessionRef.current?.user.id !== copyFallback.ownerId) { showToast('请登录生成这张图片时的账号后重新下载，不会重复扣额度。'); return; } try { downloadPng(copyFallback.blob, copyFallback.filename); } catch { showToast('浏览器未允许下载，请检查下载权限后重试，不会重复扣额度。'); } }} />}</div>}>
                 <div className="chat-project-bar"><label><span>当前对话</span><Input aria-label="工作页项目名称" placeholder="未命名对话" value={activeProjectName} maxLength={48} onChange={event => setActiveProjectName(event.target.value)} /></label><span className={`studio-save-state is-${saveState}`}>{saveState === 'saved' ? <><Check size={13} /> 已自动保存</> : saveState === 'saving' ? '保存中…' : saveState === 'error' ? '本地保存失败' : '仅保存在本机'}</span></div>
                 <Tabs value={chatSection} onValueChange={value => setChatSection(value as typeof chatSection)}>

@@ -33,4 +33,6 @@ export interface PhoneSettings {
   otherBubbleColor: string;
   backgroundColor: string;
   backgroundImage: string | null;
+  exportWidth: number;
+  exportHeight: number;
 }
