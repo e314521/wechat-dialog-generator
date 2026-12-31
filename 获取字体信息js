@@ -1,0 +1,85 @@
+Java.perform(function () {
+    var WindowManagerGlobal = Java.use("android.view.WindowManagerGlobal");
+    var ViewGroup = Java.use("android.view.ViewGroup");
+    var TextView = Java.use("android.widget.TextView");
+    var JavaString = Java.use("java.lang.String");
+    var TextRunShaper = Java.use("android.graphics.text.TextRunShaper");
+    var MMEditText = Java.use("com.tencent.mm.ui.widget.MMEditText");
+
+    function getVariationSettings(view) {
+        if (!view) return;
+        if (TextView.class.isInstance(view)) {
+            var tv = Java.cast(view, TextView);
+            var hint = tv.getHint();
+            // if (MMEditText.class.isInstance(view)) {
+            //     var width = view.getWidth();
+            //     var height = view.getHeight();
+            //     var tv = Java.cast(view, TextView);
+            //     var text = tv.getText();
+            //     if (text && text.length() > 0) {
+            //         console.log("[" + view.getClass().getSimpleName() + "] " + text.toString() + "    控件宽高: " + width + " x " + height + " px");
+            //     }
+            // }
+            if (hint && hint.toString().indexOf("可按住") !== -1) {
+                var paint = tv.getPaint();
+                var config = tv.getContext().getResources().getConfiguration();
+
+
+                console.log("==================================================");
+                var width = view.getWidth();
+                var height = view.getHeight();
+                var tv = Java.cast(view, TextView);
+                var text = tv.getText();
+                console.log("控件宽高: " + width + " x " + height + " px");
+                if (text && text.length() > 0) {
+                    console.log("[" + view.getClass().getSimpleName() + "] " + text.toString() + "    控件宽高: " + width + " x " + height + " px");
+                }
+
+                // 1. 直接读取 View 和 Paint 层的 fontVariationSettings
+                console.log("[1] TextView.getFontVariationSettings(): " + tv.getFontVariationSettings());
+                console.log("[2] Paint.getFontVariationSettings(): " + paint.getFontVariationSettings());
+                console.log("[3] 系统全局字重调整 (fontWeightAdjustment): " + config.fontWeightAdjustment.value);
+                console.log("[4] Class: " + view.getClass().getSimpleName());
+
+                // 2. 通过 TextRunShaper 读取 MiSansVF.ttf 实际生效的变体轴 (Axes)
+                try {
+                    var sample = JavaString.$new("可");
+                    var glyphs = TextRunShaper.shapeTextRun(sample, 0, 1, 0, 1, 0, 0, false, paint);
+                    var font = glyphs.getFont(0);
+                    console.log("[4] 实际渲染字体文件: " + font.getFile());
+
+                    var axes = font.getAxes(); // 返回 FontVariationAxis[]
+                    if (axes && axes.length > 0) {
+                        var cssParts = [];
+                        for (var i = 0; i < axes.length; i++) {
+                            var tag = axes[i].getTag();
+                            var val = axes[i].getStyleValue();
+                            console.log("    -> 激活字体轴: '" + tag + "' = " + val);
+                            cssParts.push('"' + tag + '" ' + val);
+                        }
+                        console.log("[5] 直接可用的 CSS font-variation-settings: " + cssParts.join(", ") + ";");
+                    } else {
+                        console.log("    -> Font.getAxes() 为空 (使用字体文件内部默认轴)");
+                    }
+                } catch (e) {
+                    console.log("[4] 轴读取提示: " + e);
+                }
+                console.log("==================================================");
+            }
+        }
+        if (ViewGroup.class.isInstance(view)) {
+            var group = Java.cast(view, ViewGroup);
+            for (var i = 0; i < group.getChildCount(); i++) {
+                getVariationSettings(group.getChildAt(i));
+            }
+        }
+    }
+
+    Java.scheduleOnMainThread(function () {
+        var wmg = WindowManagerGlobal.getInstance();
+        var rootNames = wmg.getViewRootNames();
+        for (var i = 0; i < rootNames.length; i++) {
+            getVariationSettings(wmg.getRootView(rootNames[i]));
+        }
+    });
+});

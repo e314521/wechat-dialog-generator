@@ -41,7 +41,10 @@ export function WorkspacePanels({ children, preview, previewActions, previewTitl
     <section className="workspace-editor-scroll" aria-label="内容编辑区" tabIndex={0}>{children}</section>
     <aside className="workspace-preview" aria-label="固定预览区">
       <header className="workspace-preview-header"><div><Smartphone size={16} /><h2>{previewTitle}</h2></div><p>{previewDescription}</p></header>
-      <div className="workspace-preview-body" ref={bodyRef} style={{ '--workspace-phone-width': `${phoneWidth}px`, '--workspace-phone-height': `${phoneHeight}px`, '--workspace-phone-scale': phoneWidth / exportWidth} as CSSProperties}>{preview}</div>
+      <div className="workspace-preview-body" ref={bodyRef} style={{ '--workspace-phone-width': `${phoneWidth}px`, '--workspace-phone-height': `${phoneHeight}px`, '--workspace-phone-scale': phoneWidth / exportWidth} as CSSProperties}>{preview}
+      
+      
+      </div>
       {previewActions && <footer className="workspace-preview-actions">{previewActions}</footer>}
     </aside>
   </div>

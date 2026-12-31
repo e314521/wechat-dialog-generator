@@ -1,0 +1,81 @@
+Java.perform(function () {
+    var Paint = Java.use("android.graphics.Paint");
+    var PaintStyle = Java.use("android.graphics.Paint$Style");
+    var Color = Java.use("android.graphics.Color");
+    var TextView = Java.use("android.widget.EditText");
+    var MMEditText = Java.use("com.tencent.mm.ui.widget.MMEditText");
+
+    // 1. 初始化专门用于画字框的画笔
+    var boxPaint = Paint.$new();
+    boxPaint.setStyle(PaintStyle.STROKE.value);
+    boxPaint.setColor(Color.RED.value); // 框的颜色（可改为 Color.BLUE.value 等）
+    boxPaint.setStrokeWidth(2.0);       // 框的线条粗细 (px)
+    boxPaint.setAntiAlias(true);
+
+    var isDrawing = false;
+
+    TextView.onDraw.implementation = function (canvas) {
+        if (isDrawing) {
+            return this.onDraw(canvas);
+        }
+
+        if (true ) {
+            isDrawing = true;
+            try {
+                // 先让系统正常把文字和光标画出来
+                this.onDraw(canvas);
+
+                var text = this.getText();
+		
+                var layout = this.getLayout();
+
+                // 只有存在文字且排版 Layout 已生成时才画框
+                if (text && text.length() > 0 && layout !== null) {
+                    canvas.save();
+
+                    // 关键坐标偏移：TextView 内部绘制文字时受内边距和滚动条影响
+                    var totalPaddingLeft = this.getTotalPaddingLeft();
+                    var totalPaddingTop = this.getTotalPaddingTop();
+                    var scrollX = this.getScrollX();
+                    var scrollY = this.getScrollY();
+                    canvas.translate(totalPaddingLeft - scrollX, totalPaddingTop - scrollY);
+
+                    var len = text.length();
+                    var str = text.toString();
+                    for (var i = 0; i < len; i++) {
+                        // 跳过换行符，避免画出跨行异常长框
+                        if (str.charAt(i) === '\n' || str.charAt(i) === '\r') {
+                            continue;
+                        }
+
+                        var line = layout.getLineForOffset(i);
+                        var top = layout.getLineTop(line);
+                        var bottom = layout.getLineBottom(line);
+                        var left = layout.getPrimaryHorizontal(i);
+
+                        // 判断下一个字符是否仍在同一行，若已换行则取当前行最右侧坐标
+                        var right;
+                        if (i + 1 < len && layout.getLineForOffset(i + 1) === line) {
+                            right = layout.getPrimaryHorizontal(i + 1);
+                        } else {
+                            right = layout.getLineRight(line);
+                        }
+
+                        // 防止从右向左排版（RTL）或特殊字符导致 left > right
+                        if (right > left) {
+                            canvas.drawRect(left, top, right, bottom, boxPaint);
+                        }
+                    }
+
+                    canvas.restore();
+                }
+            } finally {
+                isDrawing = false;
+            }
+        } else {
+            this.onDraw(canvas);
+        }
+    };
+
+    console.log("[*] 单字画框 Hook 已加载，请在输入框输入或点击触发刷新...");
+});
