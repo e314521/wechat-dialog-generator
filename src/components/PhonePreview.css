@@ -699,17 +699,6 @@
   font-weight: 330;
   font-variation-settings: "wght" 330;
 }
-
-/*
-.wc-phone-xiaomi13 .wc-input-box span {
-  text-align: center;
-  font-family: "MiSans";
-  font-weight: 330;
-  font-variation-settings: "wght" 330;
-  font-size: 38px;
-  color: rgba(0, 0, 0, 0.2);
-}*/
-
 .wc-phone-xiaomi13 .wc-bottom-icon svg,
 .wc-phone-xiaomi13 .wc-bottom-icon img {
   width: 86px;
@@ -730,6 +719,58 @@
   background: #3d3d3d; 
   border-radius: 6px;
   border: 1px solid #808080;
+}
 
+.wc-phone-xiaomi13 .wc-bubble {
+  font-family: "MiSans", sans-serif;
+  font-size: 46px;
+  font-weight: 330;
+  font-variation-settings: "wght" 330;
+  padding: 22px 32px 22px 46px;
+}
+
+/* 
+.wc-phone-xiaomi13 .wc-chat-content {
+    padding: 16px;
+}
+.wc-phone-xiaomi13 .wc-dialog {
+    margin-bottom: 0px;
 
 }
+.wc-phone-xiaomi13 .wc-face {
+    display: flex;
+    width: 140px;
+    height: 140px;
+    align-items: center;    
+    justify-content: center;
+}
+.wc-phone-xiaomi13 .wc-body{
+
+  padding: 16px 0px 16px 0px;
+}
+.wc-phone-xiaomi13 .wc-bubble {
+  font-family: "MiSans", sans-serif;
+  font-size: 46px;
+  font-weight: 330;
+  font-variation-settings: "wght" 330;
+  padding: 22px 32px 22px 46px;
+}
+
+.wc-phone-xiaomi13 .wc-face img {
+    width: 108px;
+    height: 108px;
+    object-fit: cover;
+    display: block;   
+    border-radius: 15px;
+}
+/* .wc-phone-xiaomi13 .wc-face {
+    width: 139px;
+    height: 139px;
+    padding: 21px;
+}
+
+.wc-phone-xiaomi13 .wc-face img {
+    width: 108px;
+    height: 108px;
+    object-fit: cover;
+} */

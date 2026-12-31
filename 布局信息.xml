@@ -1,0 +1,599 @@
+[+] 发现控件 [LinearLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: android:layout/screen_simple (0x109010e) -->
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+  <ViewStub android:theme="?16843825" android:id="@android:id/action_mode_bar_stub" android:layout="@android:layout/action_mode_bar" android:inflatedId="@android:id/action_mode_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+  </ViewStub>
+  <FrameLayout android:id="@android:id/content" android:layout_width="match_parent" android:layout_height="match_parent" android:foreground="?16842841" android:foregroundGravity="0x37" android:foregroundInsidePadding="false">
+  </FrameLayout>
+</LinearLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [SwipeBackLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/cxh (0x7f0e1c33) -->
+<com.tencent.mm.ui.widget.SwipeBackLayout android:id="@com.tencent.mm:id/nsv" android:layout_width="match_parent" android:layout_height="match_parent">
+</com.tencent.mm.ui.widget.SwipeBackLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [FrostedContentView] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/bxp (0x7f0e1559) -->
+<com.tencent.mm.ui.FrostedContentView android:id="@com.tencent.mm:id/jlt" android:background="@0" android:layout_width="match_parent" android:layout_height="match_parent">
+  <Button android:id="@com.tencent.mm:id/jmd" android:background="@0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+  </Button>
+</com.tencent.mm.ui.FrostedContentView>
+==================================================
+
+==================================================
+[+] 发现控件 [RelativeLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/ss (0x7f0e0318) -->
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+  <com.tencent.mm.pluginsdk.ui.chat.ChattingUILayout android:orientation="vertical" android:id="@com.tencent.mm:id/bkb" android:focusable="true" android:focusableInTouchMode="true" android:clickable="true" android:longClickable="true" android:style="@com.tencent.mm:style/n6">
+    <ViewStub android:id="@com.tencent.mm:id/bkr" android:layout="@com.tencent.mm:layout/bb" android:layout_width="match_parent" android:layout_height="wrap_content">
+    </ViewStub>
+    <ViewStub android:id="@com.tencent.mm:id/p2p" android:layout="@com.tencent.mm:layout/t6" android:layout_width="match_parent" android:layout_height="wrap_content">
+    </ViewStub>
+    <ViewStub android:id="@com.tencent.mm:id/p2q" android:layout="@com.tencent.mm:layout/bql" android:layout_width="match_parent" android:layout_height="wrap_content">
+    </ViewStub>
+    <FrameLayout android:id="@com.tencent.mm:id/bqh" android:layout_width="match_parent" android:layout_height="match_parent">
+      <com.tencent.mm.pluginsdk.ui.chat.ChattingScrollLayout android:orientation="vertical" android:id="@com.tencent.mm:id/bqg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.tencent.mm.pluginsdk.ui.chat.ChattingContent android:id="@com.tencent.mm:id/bki" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+          <include android:layout="@com.tencent.mm:layout/t2">
+          </include>
+          <com.tencent.mm.ui.chatting.view.MMChattingListView android:id="@com.tencent.mm:id/bm6" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+          </com.tencent.mm.ui.chatting.view.MMChattingListView>
+          <ViewStub android:id="@com.tencent.mm:id/qh1" android:layout="@com.tencent.mm:layout/dhi" android:layout_width="match_parent" android:layout_height="match_parent">
+          </ViewStub>
+          <ViewStub android:id="@com.tencent.mm:id/p2d" android:layout="@com.tencent.mm:layout/y6" android:layout_width="match_parent" android:layout_height="match_parent">
+          </ViewStub>
+          <ViewStub android:id="@com.tencent.mm:id/p2j" android:layout="@com.tencent.mm:layout/y8" android:layout_width="match_parent" android:layout_height="match_parent">
+          </ViewStub>
+          <ViewStub android:id="@com.tencent.mm:id/p2g" android:layout="@com.tencent.mm:layout/y7" android:layout_width="match_parent" android:layout_height="match_parent">
+          </ViewStub>
+          <FrameLayout android:id="@com.tencent.mm:id/bl0" android:layout_width="match_parent" android:layout_height="match_parent">
+          </FrameLayout>
+          <FrameLayout android:id="@com.tencent.mm:id/jln" android:layout_width="match_parent" android:layout_height="match_parent">
+          </FrameLayout>
+          <ViewStub android:id="@com.tencent.mm:id/mdk" android:layout="@com.tencent.mm:layout/cis" android:inflatedId="@com.tencent.mm:id/mds" android:layout_width="match_parent" android:layout_height="match_parent">
+          </ViewStub>
+          <ViewStub android:id="@com.tencent.mm:id/p2z" android:layout="@com.tencent.mm:layout/d3y" android:layout_width="match_parent" android:layout_height="match_parent">
+          </ViewStub>
+          <ViewStub android:id="@com.tencent.mm:id/p3g" android:layout="@com.tencent.mm:layout/d40" android:layout_width="match_parent" android:layout_height="match_parent">
+          </ViewStub>
+          <LinearLayout android:gravity="center" android:layout_gravity="0x5" android:id="@com.tencent.mm:id/bm4" android:background="@com.tencent.mm:drawable/o7" android:paddingTop="8.0dip" android:paddingRight="14.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="64.80px /* @com.tencent.mm:dimen/hi */">
+            <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/suu" android:paddingTop="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@com.tencent.mm:raw/chatting_tips_icon" android:contentDescription="@0" android:iconColor="#FF07C160 /* @com.tencent.mm:color/aaq */">
+            </com.tencent.mm.ui.widget.imageview.WeImageView>
+            <TextView android:textSize="14.0dip" android:textColor="#FF07C160 /* @com.tencent.mm:color/aaq */" android:id="@com.tencent.mm:id/bm5" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            </TextView>
+          </LinearLayout>
+          <TextView android:textSize="37.80px /* @com.tencent.mm:dimen/b3 */" android:textColor="#FF07C160 /* @com.tencent.mm:color/m */" android:gravity="center" android:layout_gravity="0x800035" android:id="@com.tencent.mm:id/vu" android:background="@com.tencent.mm:drawable/o7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="43.20px /* @com.tencent.mm:dimen/hf */" android:minHeight="97.20px /* @com.tencent.mm:dimen/d9 */" android:paddingStart="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingEnd="43.20px /* @com.tencent.mm:dimen/cn */">
+          </TextView>
+          <ViewStub android:layout_gravity="0x33" android:id="@com.tencent.mm:id/svu" android:layout="@com.tencent.mm:layout/e30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.20px /* @com.tencent.mm:dimen/bm */" android:layout_marginTop="32.40px /* @com.tencent.mm:dimen/c9 */">
+          </ViewStub>
+          <ViewStub android:layout_gravity="0x53" android:id="@com.tencent.mm:id/svt" android:layout="@com.tencent.mm:layout/e2z" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.20px /* @com.tencent.mm:dimen/bm */" android:layout_marginBottom="32.40px /* @com.tencent.mm:dimen/c9 */">
+          </ViewStub>
+          <LinearLayout android:gravity="center" android:layout_gravity="0x55" android:id="@com.tencent.mm:id/bm2" android:background="@com.tencent.mm:drawable/o7" android:paddingTop="8.0dip" android:paddingRight="14.0dip" android:paddingBottom="8.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="64.80px /* @com.tencent.mm:dimen/hi */">
+            <ImageView android:layout_gravity="0x10" android:paddingTop="1.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@com.tencent.mm:raw/chatting_tips_icon" android:contentDescription="@0" android:rotation="180.0">
+            </ImageView>
+            <TextView android:textSize="14.0dip" android:textColor="#FF07C160 /* @com.tencent.mm:color/aaq */" android:id="@com.tencent.mm:id/bm3" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            </TextView>
+          </LinearLayout>
+          <LinearLayout android:orientation="vertical" android:id="@com.tencent.mm:id/bk8" android:layout_width="match_parent" android:layout_height="wrap_content">
+          </LinearLayout>
+          <FrameLayout android:id="@com.tencent.mm:id/bp3" android:background="#FFEDEDED /* @com.tencent.mm:color/jf */" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ProgressBar android:layout_gravity="0x11" android:id="@com.tencent.mm:id/bp2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:style="@com.tencent.mm:style/x4">
+            </ProgressBar>
+          </FrameLayout>
+        </com.tencent.mm.pluginsdk.ui.chat.ChattingContent>
+        <com.tencent.mm.pluginsdk.ui.chat.ChatFooter android:id="@com.tencent.mm:id/k52" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="-1080.00px /* @com.tencent.mm:dimen/w8 */">
+        </com.tencent.mm.pluginsdk.ui.chat.ChatFooter>
+        <ViewStub android:id="@com.tencent.mm:id/k51" android:layout="@com.tencent.mm:layout/ta" android:layout_width="match_parent" android:layout_height="151.20px /* @com.tencent.mm:dimen/dj */">
+        </ViewStub>
+        <ViewStub android:id="@com.tencent.mm:id/p2h" android:layout="@com.tencent.mm:layout/y9" android:layout_width="match_parent" android:layout_height="wrap_content">
+        </ViewStub>
+      </com.tencent.mm.pluginsdk.ui.chat.ChattingScrollLayout>
+      <com.tencent.mm.magicbrush.plugin.emoji.ui.MEHolderView android:id="@com.tencent.mm:id/bls" android:layout_width="match_parent" android:layout_height="match_parent">
+      </com.tencent.mm.magicbrush.plugin.emoji.ui.MEHolderView>
+      <View android:id="@com.tencent.mm:id/ob8" android:background="#80000000 /* @com.tencent.mm:color/y4 */" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:importantForAccessibility="2">
+      </View>
+      <ViewStub android:id="@com.tencent.mm:id/p2f" android:layout="@com.tencent.mm:layout/s5" android:layout_width="match_parent" android:layout_height="wrap_content">
+      </ViewStub>
+      <ViewStub android:id="@com.tencent.mm:id/s_n" android:layout="@com.tencent.mm:layout/c85" android:layout_width="match_parent" android:layout_height="wrap_content">
+      </ViewStub>
+      <ViewStub android:id="@com.tencent.mm:id/wv8" android:layout="@com.tencent.mm:layout/e0r" android:layout_width="match_parent" android:layout_height="wrap_content">
+      </ViewStub>
+      <ViewStub android:id="@com.tencent.mm:id/wv9" android:layout="@com.tencent.mm:layout/e0t" android:layout_width="match_parent" android:layout_height="wrap_content">
+      </ViewStub>
+      <ViewStub android:id="@com.tencent.mm:id/p31" android:layout="@com.tencent.mm:layout/cxs" android:layout_width="match_parent" android:layout_height="wrap_content">
+      </ViewStub>
+      <ViewStub android:id="@com.tencent.mm:id/p2r" android:layout="@com.tencent.mm:layout/brs" android:layout_width="match_parent" android:layout_height="wrap_content">
+      </ViewStub>
+    </FrameLayout>
+  </com.tencent.mm.pluginsdk.ui.chat.ChattingUILayout>
+</RelativeLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [ActionBarContainer] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/bb (0x7f0e0067) -->
+<androidx.appcompat.widget.ActionBarContainer android:gravity="0x30" android:id="@com.tencent.mm:id/ei" android:layout_width="match_parent" android:layout_height="wrap_content" android:touchscreenBlocksFocus="true" android:style="@com.tencent.mm:style/ib">
+  <androidx.appcompat.widget.Toolbar android:id="@com.tencent.mm:id/ef" android:layout_width="match_parent" android:layout_height="wrap_content" android:style="?2130970066">
+  </androidx.appcompat.widget.Toolbar>
+  <androidx.appcompat.widget.ActionBarContextView android:theme="?2130968657" android:id="@com.tencent.mm:id/f3" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:style="?2130968675">
+  </androidx.appcompat.widget.ActionBarContextView>
+</androidx.appcompat.widget.ActionBarContainer>
+==================================================
+
+==================================================
+[+] 发现控件 [RelativeLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/ba (0x7f0e0066) -->
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@com.tencent.mm:id/cob" android:layout_width="match_parent" android:layout_height="match_parent">
+  <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+    <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/actionbar_up_indicator" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent">
+      <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/a4p" android:background="@0" android:paddingLeft="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingRight="10.80px /* @com.tencent.mm:dimen/bl */" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@com.tencent.mm:raw/arrow_left_regular" android:contentDescription="'返回' /* @com.tencent.mm:string/ig */">
+      </com.tencent.mm.ui.widget.imageview.WeImageView>
+      <TextView android:textSize="37.80px /* @com.tencent.mm:dimen/b3 */" android:textColor="#E6000000 /* @com.tencent.mm:color/a0c */" android:gravity="center" android:layout_gravity="0x10" android:id="@com.tencent.mm:id/osp" android:background="@com.tencent.mm:drawable/co8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="43.20px /* @com.tencent.mm:dimen/cn */" android:minWidth="54.00px /* @com.tencent.mm:dimen/cs */" android:minHeight="54.00px /* @com.tencent.mm:dimen/cs */">
+      </TextView>
+      <TextView android:textSize="45.90px /* @com.tencent.mm:dimen/r */" android:textColor="#E6000000 /* @com.tencent.mm:color/a0e */" android:gravity="center" android:id="@com.tencent.mm:id/fv" android:paddingLeft="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingRight="43.20px /* @com.tencent.mm:dimen/cn */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="send">
+      </TextView>
+    </LinearLayout>
+    <ImageView android:id="@com.tencent.mm:id/ocr" android:visibility="gone" android:layout_width="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_height="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_marginEnd="21.60px /* @com.tencent.mm:dimen/dv */">
+    </ImageView>
+  </LinearLayout>
+  <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@com.tencent.mm:id/gp" android:paddingLeft="108.00px /* @com.tencent.mm:dimen/op */" android:paddingRight="108.00px /* @com.tencent.mm:dimen/op */" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true">
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="0x1" android:orientation="horizontal" android:id="@com.tencent.mm:id/obq" android:layout_width="wrap_content" android:layout_height="wrap_content">
+      <LinearLayout android:gravity="center_vertical" android:layout_gravity="0x1" android:orientation="horizontal" android:id="@com.tencent.mm:id/obp" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="45.90px /* @com.tencent.mm:dimen/r */" android:textColor="#E6000000 /* @com.tencent.mm:color/bx */" android:ellipsize="2" android:gravity="center_vertical" android:layout_gravity="0x10" android:id="@com.tencent.mm:id/obn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0">
+        </TextView>
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="0x10" android:id="@com.tencent.mm:id/wm3" android:visibility="gone" android:layout_width="18.659973dip" android:layout_height="14.0dip" android:layout_marginLeft="4.0dip" android:src="@com.tencent.mm:drawable/dh7" android:iconColor="#00000000 /* @com.tencent.mm:color/a9e */">
+        </com.tencent.mm.ui.widget.imageview.WeImageView>
+        <TextView android:textSize="37.80px /* @com.tencent.mm:dimen/b3 */" android:textColor="#E6000000 /* @com.tencent.mm:color/bx */" android:ellipsize="2" android:gravity="center_vertical" android:layout_gravity="0x10" android:id="@com.tencent.mm:id/obr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" android:layout_weight="1.0" android:layout_marginStart="4.0dip">
+        </TextView>
+      </LinearLayout>
+      <ImageView android:id="@com.tencent.mm:id/ova" android:visibility="gone" android:layout_width="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_height="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip">
+      </ImageView>
+      <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/obo" android:visibility="gone" android:layout_width="12.0dip" android:layout_height="24.0dip" android:src="@com.tencent.mm:raw/icons_outlined_arrow" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip">
+      </com.tencent.mm.ui.widget.imageview.WeImageView>
+      <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/gck" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/f */" android:src="@com.tencent.mm:raw/chat_force_notify_icon">
+      </com.tencent.mm.ui.widget.imageview.WeImageView>
+      <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/nxp" android:visibility="gone" android:layout_width="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_height="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/f */" android:src="@com.tencent.mm:raw/icons_outlined_talk" android:iconColor="#FFB2B2B2 /* @com.tencent.mm:color/eb */">
+      </com.tencent.mm.ui.widget.imageview.WeImageView>
+      <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/k10" android:visibility="gone" android:layout_width="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_height="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_marginLeft="5.40px /* @com.tencent.mm:dimen/j_ */" android:src="@com.tencent.mm:raw/icons_outlined_bellring_off" android:iconColor="#FFB2B2B2 /* @com.tencent.mm:color/eb */">
+      </com.tencent.mm.ui.widget.imageview.WeImageView>
+      <ImageView android:id="@com.tencent.mm:id/ku4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/f */" android:src="@com.tencent.mm:raw/chat_phone_notify_title_icon">
+      </ImageView>
+      <ImageView android:id="@com.tencent.mm:id/ld9" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/f */" android:src="@com.tencent.mm:raw/qq">
+      </ImageView>
+      <ImageView android:id="@com.tencent.mm:id/lst" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/f */" android:src="@com.tencent.mm:raw/chat_reject_icon">
+      </ImageView>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="0x1" android:orientation="horizontal" android:id="@com.tencent.mm:id/nqu" android:layout_width="wrap_content" android:layout_height="wrap_content">
+      <TextView android:textSize="37.80px /* @com.tencent.mm:dimen/h2 */" android:textColor="#8C000000 /* @com.tencent.mm:color/jj */" android:ellipsize="3" android:id="@com.tencent.mm:id/nqs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true">
+      </TextView>
+      <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/nqt" android:visibility="gone" android:layout_width="8.0dip" android:layout_height="16.0dip" android:src="@com.tencent.mm:raw/icons_outlined_arrow" android:layout_marginStart="2.0dip" android:layout_marginEnd="2.0dip">
+      </com.tencent.mm.ui.widget.imageview.WeImageView>
+    </LinearLayout>
+  </LinearLayout>
+  <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/coz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@com.tencent.mm:id/coy" android:layout_width="wrap_content" android:layout_height="match_parent">
+    </LinearLayout>
+  </LinearLayout>
+</RelativeLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [LinearLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/bk (0x7f0e0073) -->
+<RelativeLayout android:id="@com.tencent.mm:id/el" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="?2130968651">
+  <RelativeLayout android:gravity="center" android:id="@com.tencent.mm:id/gp" android:paddingLeft="108.00px /* @com.tencent.mm:dimen/op */" android:paddingRight="108.00px /* @com.tencent.mm:dimen/op */" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@com.tencent.mm:id/oct" android:layout_width="wrap_content" android:layout_height="match_parent">
+      <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/ocr" android:visibility="gone" android:layout_width="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_height="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_marginEnd="21.60px /* @com.tencent.mm:dimen/dv */">
+        </com.tencent.mm.ui.widget.imageview.WeImageView>
+        <TextView android:textSize="45.90px /* @com.tencent.mm:dimen/r */" android:textColor="#E6000000 /* @com.tencent.mm:color/bx */" android:ellipsize="3" android:gravity="center_vertical" android:id="@android:id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true">
+        </TextView>
+        <android.widget.ProgressBar android:id="@com.tencent.mm:id/lbl" android:visibility="gone" android:layout_width="22.0dip" android:layout_height="22.0dip" android:layout_marginStart="21.60px /* @com.tencent.mm:dimen/dv */" android:style="@com.tencent.mm:style/w9">
+        </android.widget.ProgressBar>
+      </LinearLayout>
+      <TextView android:ellipsize="3" android:gravity="center_vertical" android:id="@android:id/text2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:style="@com.tencent.mm:style/id">
+      </TextView>
+    </LinearLayout>
+  </RelativeLayout>
+  <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@com.tencent.mm:id/h1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="129.60px /* @com.tencent.mm:dimen/df */" android:layout_centerVertical="true">
+    <com.tencent.mm.ui.widget.AlbumChooserView android:textSize="45.90px /* @com.tencent.mm:dimen/r */" android:textColor="#E6000000 /* @com.tencent.mm:color/bx */" android:gravity="center_vertical" android:id="@com.tencent.mm:id/gg" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    </com.tencent.mm.ui.widget.AlbumChooserView>
+  </LinearLayout>
+  <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/actionbar_up_indicator" android:paddingLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingRight="21.60px /* @com.tencent.mm:dimen/dv */" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent">
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/actionbar_up_indicator_btn" android:background="@0" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@com.tencent.mm:drawable/b5" android:contentDescription="'返回' /* @com.tencent.mm:string/cd */">
+    </com.tencent.mm.ui.widget.imageview.WeImageView>
+  </LinearLayout>
+  <TextView android:textSize="45.90px /* @com.tencent.mm:dimen/r */" android:textColor="#E6000000 /* @com.tencent.mm:color/a0e */" android:gravity="center" android:id="@com.tencent.mm:id/i0i" android:paddingLeft="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingRight="43.20px /* @com.tencent.mm:dimen/cn */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="send">
+  </TextView>
+  <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/coz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@com.tencent.mm:id/coy" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    </LinearLayout>
+  </LinearLayout>
+</RelativeLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [LinearLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/b9 (0x7f0e0063) -->
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:minHeight="?2130968651">
+  <ImageButton android:id="@com.tencent.mm:id/g3" android:background="@0" android:paddingLeft="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingRight="43.20px /* @com.tencent.mm:dimen/cn */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent">
+  </ImageButton>
+  <TextView android:id="@com.tencent.mm:id/bzc" android:visibility="gone" android:style="@com.tencent.mm:style/n7">
+  </TextView>
+  <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <TextView android:textSize="45.90px /* @com.tencent.mm:dimen/r */" android:textColor="#E6000000 /* @com.tencent.mm:color/a0e */" android:gravity="center" android:id="@com.tencent.mm:id/fu" android:paddingLeft="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingRight="43.20px /* @com.tencent.mm:dimen/cn */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="send" android:includeFontPadding="false">
+    </TextView>
+    <ImageView android:id="@com.tencent.mm:id/s89" android:visibility="gone" android:layout_marginTop="32.40px /* @com.tencent.mm:dimen/c9 */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_alignTop="@com.tencent.mm:id/fu" android:layout_alignRight="@com.tencent.mm:id/fu" android:style="@com.tencent.mm:style/ry">
+    </ImageView>
+  </RelativeLayout>
+  <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/r3" android:background="@com.tencent.mm:drawable/ays" android:paddingLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingRight="21.60px /* @com.tencent.mm:dimen/dv */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginEnd="21.60px /* @com.tencent.mm:dimen/dv */">
+    <ImageView android:layout_gravity="0x11" android:layout_width="64.80px /* @com.tencent.mm:dimen/ln */" android:layout_height="64.80px /* @com.tencent.mm:dimen/ln */" android:src="@com.tencent.mm:raw/actionbar_icon_light_search">
+    </ImageView>
+  </LinearLayout>
+  <include android:layout_gravity="0x800005" android:id="@com.tencent.mm:id/ft" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout="@com.tencent.mm:layout/b7">
+  </include>
+  <com.tencent.mm.ui.widget.button.WeButton android:id="@com.tencent.mm:id/fp" android:visibility="gone" android:layout_marginRight="43.20px /* @com.tencent.mm:dimen/bf */" android:text="send" android:style="@com.tencent.mm:style/xm">
+  </com.tencent.mm.ui.widget.button.WeButton>
+  <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/fq" android:paddingLeft="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingRight="43.20px /* @com.tencent.mm:dimen/cn */" android:visibility="gone" android:layout_width="151.20px /* @com.tencent.mm:dimen/dj */" android:layout_height="match_parent" android:iconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+    </com.tencent.mm.ui.widget.imageview.WeImageView>
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/fr" android:paddingLeft="43.20px /* @com.tencent.mm:dimen/cn */" android:paddingRight="21.60px /* @com.tencent.mm:dimen/dv */" android:visibility="gone" android:layout_width="129.60px /* @com.tencent.mm:dimen/df */" android:layout_height="match_parent" android:iconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+    </com.tencent.mm.ui.widget.imageview.WeImageView>
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/fs" android:paddingLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingRight="43.20px /* @com.tencent.mm:dimen/cn */" android:visibility="gone" android:layout_width="129.60px /* @com.tencent.mm:dimen/df */" android:layout_height="match_parent" android:iconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+    </com.tencent.mm.ui.widget.imageview.WeImageView>
+    <ImageView android:id="@com.tencent.mm:id/d2h" android:visibility="gone" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_alignTop="@com.tencent.mm:id/fq" android:layout_alignRight="@com.tencent.mm:id/fq" android:style="@com.tencent.mm:style/ry">
+    </ImageView>
+    <ImageView android:id="@com.tencent.mm:id/d2i" android:visibility="gone" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_alignTop="@com.tencent.mm:id/fr" android:layout_alignRight="@com.tencent.mm:id/fr" android:style="@com.tencent.mm:style/ry">
+    </ImageView>
+    <ImageView android:id="@com.tencent.mm:id/d2j" android:visibility="gone" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_alignTop="@com.tencent.mm:id/fs" android:layout_alignRight="@com.tencent.mm:id/fs" android:style="@com.tencent.mm:style/ry">
+    </ImageView>
+  </RelativeLayout>
+</LinearLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [FrameLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/t2 (0x7f0e0325) -->
+<FrameLayout android:id="@com.tencent.mm:id/bk_" android:layout_width="match_parent" android:layout_height="match_parent">
+  <com.tencent.mm.ui.chatting.ChattingImageBGView android:id="@com.tencent.mm:id/bka" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="6" android:adjustViewBounds="true">
+  </com.tencent.mm.ui.chatting.ChattingImageBGView>
+  <ImageView android:id="@com.tencent.mm:id/agr" android:background="#99000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+  </ImageView>
+</FrameLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [LinearLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/bsi (0x7f0e1416) -->
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+  <ProgressBar android:id="@com.tencent.mm:id/bp1" android:padding="15.0dip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:style="@com.tencent.mm:style/x4">
+  </ProgressBar>
+</LinearLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [ScrollControlRecyclerView] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/xy (0x7f0e0439) -->
+<com.tencent.mm.pluginsdk.ui.tools.ScrollControlRecyclerView android:scrollbars="0x200" android:layout_width="match_parent" android:layout_height="match_parent">
+</com.tencent.mm.pluginsdk.ui.tools.ScrollControlRecyclerView>
+==================================================
+
+==================================================
+[+] 发现控件 [LinearLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/w7 (0x7f0e03d7) -->
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:layout_below="@com.tencent.mm:id/br1" android:style="@com.tencent.mm:style/ek">
+  <View android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+  </View>
+  <com.tencent.mm.ui.base.AnimImageView android:id="@com.tencent.mm:id/bqu" android:visibility="gone" android:layout_width="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_height="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_marginTop="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginRight="10.80px /* @com.tencent.mm:dimen/bl */">
+  </com.tencent.mm.ui.base.AnimImageView>
+  <ProgressBar android:layout_gravity="0x30" android:id="@com.tencent.mm:id/neo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.40px /* @com.tencent.mm:dimen/c9 */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:style="@com.tencent.mm:style/x4">
+  </ProgressBar>
+  <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:style="@com.tencent.mm:style/em">
+    <TextView android:layout_gravity="0x5" android:id="@com.tencent.mm:id/brc" android:visibility="gone" android:style="@com.tencent.mm:style/eq">
+    </TextView>
+    <LinearLayout android:layout_gravity="0x5" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+      <ImageView android:layout_gravity="0x10" android:id="@com.tencent.mm:id/bqx" android:style="@com.tencent.mm:style/es">
+      </ImageView>
+      <ProgressBar android:layout_gravity="0x10" android:id="@com.tencent.mm:id/ott" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="32.40px /* @com.tencent.mm:dimen/c9 */" android:style="@com.tencent.mm:style/x4">
+      </ProgressBar>
+      <ImageView android:layout_gravity="0x10" android:id="@com.tencent.mm:id/bqz" android:paddingRight="21.60px /* @com.tencent.mm:dimen/j3 */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@com.tencent.mm:raw/chatting_status_tick">
+      </ImageView>
+      <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.tencent.mm.ui.widget.MMNeat7extView android:textColor="#E6000000 /* @com.tencent.mm:color/i_ */" android:gravity="center_vertical" android:id="@com.tencent.mm:id/bkl" android:background="@com.tencent.mm:drawable/o_" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="756.00px /* @com.tencent.mm:dimen/sa */" android:minHeight="108.00px /* @com.tencent.mm:dimen/a_ */" android:style="@com.tencent.mm:style/eu">
+        </com.tencent.mm.ui.widget.MMNeat7extView>
+        <TextView android:textSize="12.0dip" android:textColor="#FF576B95 /* @com.tencent.mm:color/Link_100 */" android:id="@com.tencent.mm:id/bjp" android:paddingLeft="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingTop="5.40px /* @com.tencent.mm:dimen/bj */" android:paddingRight="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingBottom="5.40px /* @com.tencent.mm:dimen/bj */" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="0.0dip" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:includeFontPadding="false" android:paddingHorizontal="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingVertical="5.40px /* @com.tencent.mm:dimen/bj */">
+        </TextView>
+        <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/bjv" android:background="@com.tencent.mm:drawable/mr" android:paddingLeft="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingTop="5.40px /* @com.tencent.mm:dimen/bj */" android:paddingRight="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingBottom="5.40px /* @com.tencent.mm:dimen/bj */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:paddingHorizontal="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingVertical="5.40px /* @com.tencent.mm:dimen/bj */">
+          <TextView android:textSize="32.40px /* @com.tencent.mm:dimen/ja */" android:textColor="#CCFFFFFF /* @com.tencent.mm:color/BW_100_Alpha_0_8 */" android:layout_gravity="0x11" android:id="@com.tencent.mm:id/bjw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="'设为群待办' /* @com.tencent.mm:string/ft9 */" android:singleLine="true" android:includeFontPadding="false">
+          </TextView>
+        </LinearLayout>
+      </LinearLayout>
+    </LinearLayout>
+    <ViewStub android:layout_gravity="0x5" android:id="@com.tencent.mm:id/ojd" android:layout="@com.tencent.mm:layout/xi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.20px /* @com.tencent.mm:dimen/hq */" android:layout_marginRight="5.0dip">
+    </ViewStub>
+  </LinearLayout>
+  <include android:layout="@com.tencent.mm:layout/tz">
+  </include>
+</LinearLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [MaskLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/tz (0x7f0e0360) -->
+<com.tencent.mm.ui.base.MaskLayout android:id="@com.tencent.mm:id/bk4" android:clipChildren="false" android:clipToPadding="false" android:style="@com.tencent.mm:style/eh">
+  <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="@com.tencent.mm:id/bk1" android:focusable="false" android:style="@com.tencent.mm:style/ej">
+  </com.tencent.mm.ui.chatting.view.ChattingAvatarImageView>
+</com.tencent.mm.ui.base.MaskLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [X2CTextView] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/a8y (0x7f0e06b2) -->
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+</LinearLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [LinearLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/ul (0x7f0e0381) -->
+<LinearLayout android:clipChildren="false" android:clipToPadding="false" android:layout_below="@com.tencent.mm:id/br1" android:style="@com.tencent.mm:style/ek">
+  <include android:layout="@com.tencent.mm:layout/tx">
+  </include>
+  <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:style="@com.tencent.mm:style/el">
+    <TextView android:id="@com.tencent.mm:id/brc" android:visibility="gone" android:style="@com.tencent.mm:style/eq">
+    </TextView>
+    <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+      <com.tencent.mm.ui.widget.MMNeat7extView android:textColor="#E5000000 /* @com.tencent.mm:color/FG_0 */" android:ellipsize="3" android:gravity="center_vertical" android:id="@com.tencent.mm:id/bkl" android:background="@com.tencent.mm:drawable/mh" android:maxWidth="756.00px /* @com.tencent.mm:dimen/sa */" android:minHeight="108.00px /* @com.tencent.mm:dimen/a_ */" android:style="@com.tencent.mm:style/eu">
+      </com.tencent.mm.ui.widget.MMNeat7extView>
+      <com.tencent.mm.ui.base.AnimImageView android:id="@com.tencent.mm:id/bqu" android:visibility="gone" android:layout_width="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_height="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/bl */" android:layout_marginTop="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_toRightOf="@com.tencent.mm:id/bkl" android:layout_alignTop="@com.tencent.mm:id/bkl">
+      </com.tencent.mm.ui.base.AnimImageView>
+      <ProgressBar android:layout_gravity="0x30" android:id="@com.tencent.mm:id/neo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginTop="32.40px /* @com.tencent.mm:dimen/c9 */" android:layout_toRightOf="@com.tencent.mm:id/bkl" android:layout_alignTop="@com.tencent.mm:id/bkl" android:style="@com.tencent.mm:style/x4">
+      </ProgressBar>
+    </LinearLayout>
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.10px /* @com.tencent.mm:dimen/j8 */">
+      <ImageView android:id="@com.tencent.mm:id/bk5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.40px /* @com.tencent.mm:dimen/j_ */" android:layout_marginRight="8.10px /* @com.tencent.mm:dimen/j8 */" android:src="@com.tencent.mm:drawable/bws" android:layout_centerVertical="true">
+      </ImageView>
+      <TextView android:textSize="37.80px /* @com.tencent.mm:dimen/h2 */" android:textColor="?2130968604" android:id="@com.tencent.mm:id/brk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.40px /* @com.tencent.mm:dimen/j_ */" android:text="'查看全文' /* @com.tencent.mm:string/b6p */" android:layout_toRightOf="@com.tencent.mm:id/bk5" android:layout_centerVertical="true">
+      </TextView>
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/bl */">
+      <TextView android:textSize="12.0dip" android:textColor="#FF576B95 /* @com.tencent.mm:color/Link_100 */" android:id="@com.tencent.mm:id/bjp" android:paddingLeft="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingTop="5.40px /* @com.tencent.mm:dimen/bj */" android:paddingRight="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingBottom="5.40px /* @com.tencent.mm:dimen/bj */" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:text="{source}" android:includeFontPadding="false" android:paddingHorizontal="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingVertical="5.40px /* @com.tencent.mm:dimen/bj */" android:style="@com.tencent.mm:style/eb">
+      </TextView>
+      <View android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_weight="1.0">
+      </View>
+    </LinearLayout>
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="13.50px /* @com.tencent.mm:dimen/afe */">
+      <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/bjv" android:background="@com.tencent.mm:drawable/mr" android:paddingLeft="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingTop="5.40px /* @com.tencent.mm:dimen/bj */" android:paddingRight="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingBottom="5.40px /* @com.tencent.mm:dimen/bj */" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/j3 */" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:paddingHorizontal="8.10px /* @com.tencent.mm:dimen/bk */" android:paddingVertical="5.40px /* @com.tencent.mm:dimen/bj */">
+        <TextView android:textSize="32.40px /* @com.tencent.mm:dimen/ja */" android:textColor="#CCFFFFFF /* @com.tencent.mm:color/BW_100_Alpha_0_8 */" android:layout_gravity="0x11" android:id="@com.tencent.mm:id/bjw" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="'设为群待办' /* @com.tencent.mm:string/ft9 */" android:singleLine="true" android:includeFontPadding="false">
+        </TextView>
+      </LinearLayout>
+    </FrameLayout>
+    <ViewStub android:id="@com.tencent.mm:id/ojd" android:layout="@com.tencent.mm:layout/xi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/ais */">
+    </ViewStub>
+    <ViewStub android:id="@com.tencent.mm:id/suj" android:layout="@com.tencent.mm:layout/e1m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.5dip">
+    </ViewStub>
+    <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/su_" android:background="@com.tencent.mm:drawable/b9l" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/j3 */" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:minHeight="54.00px /* @com.tencent.mm:dimen/cs */">
+      <TextView android:textSize="32.40px /* @com.tencent.mm:dimen/ja */" android:textColor="#FF576B95 /* @com.tencent.mm:color/Link_100 */" android:layout_gravity="0x11" android:id="@com.tencent.mm:id/sua" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:text="'开启自动翻译' /* @com.tencent.mm:string/nf7 */" android:singleLine="true" android:includeFontPadding="false" android:layout_marginHorizontal="21.60px /* @com.tencent.mm:dimen/dv */">
+      </TextView>
+    </LinearLayout>
+  </LinearLayout>
+</LinearLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [MaskLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/tx (0x7f0e035d) -->
+<com.tencent.mm.ui.base.MaskLayout android:id="@com.tencent.mm:id/bk4" android:focusable="false" android:clipChildren="false" android:style="@com.tencent.mm:style/eg">
+  <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="@com.tencent.mm:id/bk1" android:focusable="false" android:style="@com.tencent.mm:style/ef">
+  </com.tencent.mm.ui.chatting.view.ChattingAvatarImageView>
+</com.tencent.mm.ui.base.MaskLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [RelativeLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/t8 (0x7f0e0337) -->
+<RelativeLayout android:orientation="vertical" android:id="@com.tencent.mm:id/bfp" android:background="#00000000 /* @com.tencent.mm:color/a9e */" android:layout_width="match_parent" android:layout_height="wrap_content">
+  <LinearLayout android:orientation="vertical" android:id="@com.tencent.mm:id/blr" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@com.tencent.mm:id/bl_" android:background="#FFF7F7F7 /* @com.tencent.mm:color/b */" android:visibility="gone" android:layout_width="match_parent" android:layout_height="48.0dip">
+      <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@com.tencent.mm:drawable/c7z" android:layout_width="match_parent" android:layout_height="48.0dip">
+        <ImageView android:id="@com.tencent.mm:id/oeg" android:visibility="gone" android:layout_width="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_height="48.0dip" android:src="@com.tencent.mm:drawable/bzz">
+        </ImageView>
+        <ImageView android:id="@com.tencent.mm:id/oek" android:visibility="gone" android:layout_width="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_height="48.0dip" android:src="@com.tencent.mm:drawable/c00" android:layout_alignParentRight="true">
+        </ImageView>
+        <androidx.recyclerview.widget.RecyclerView android:id="@com.tencent.mm:id/oel" android:background="#00000000 /* @com.tencent.mm:color/a9e */" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="2">
+        </androidx.recyclerview.widget.RecyclerView>
+      </RelativeLayout>
+    </RelativeLayout>
+    <FrameLayout android:gravity="center_vertical" android:id="@com.tencent.mm:id/rf5" android:background="@com.tencent.mm:drawable/y5" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+    </FrameLayout>
+    <com.tencent.mm.ui.anim.content.AnimSizeRelativeLayout android:id="@com.tencent.mm:id/blf" android:background="#FFF7F7F7 /* @com.tencent.mm:color/b */" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+      <com.tencent.mm.ui.chatting.component.TranslateControllerView android:id="@com.tencent.mm:id/blc" android:layout_width="wrap_content" android:layout_height="108.00px /* @com.tencent.mm:dimen/db */" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+      </com.tencent.mm.ui.chatting.component.TranslateControllerView>
+      <com.tencent.mm.ui.chatting.component.LoadableTextView android:ellipsize="0" android:id="@com.tencent.mm:id/ble" android:paddingTop="27.00px /* @com.tencent.mm:dimen/c8 */" android:paddingBottom="27.00px /* @com.tencent.mm:dimen/c8 */" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:maxHeight="237.60px /* @com.tencent.mm:dimen/br */" android:layout_centerVertical="true" android:layout_marginStart="162.00px /* @com.tencent.mm:dimen/dl */" android:layout_alignParentStart="true">
+      </com.tencent.mm.ui.chatting.component.LoadableTextView>
+      <LinearLayout android:gravity="center" android:id="@com.tencent.mm:id/blg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@com.tencent.mm:id/ble" android:layout_centerVertical="true">
+        <TextView android:textSize="37.80px /* @com.tencent.mm:dimen/ca */" android:textColor="#FF07C160 /* @com.tencent.mm:color/m */" android:id="@com.tencent.mm:id/bli" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="'使用' /* @com.tencent.mm:string/azv */">
+        </TextView>
+        <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/blh" android:layout_width="32.40px /* @com.tencent.mm:dimen/c9 */" android:layout_height="wrap_content" android:src="@com.tencent.mm:raw/icons_outlined_double_arrow_down" android:layout_marginStart="5.40px /* @com.tencent.mm:dimen/bj */" android:iconColor="#FF07C160 /* @com.tencent.mm:color/m */">
+        </com.tencent.mm.ui.widget.imageview.WeImageView>
+      </LinearLayout>
+    </com.tencent.mm.ui.anim.content.AnimSizeRelativeLayout>
+  </LinearLayout>
+  <LinearLayout android:orientation="vertical" android:id="@com.tencent.mm:id/bl8" android:background="#FFF7F7F7 /* @com.tencent.mm:color/b */" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@com.tencent.mm:id/blr">
+    <LinearLayout android:orientation="vertical" android:id="@com.tencent.mm:id/sup" android:layout_width="match_parent" android:layout_height="wrap_content">
+      <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/bl9" android:background="@com.tencent.mm:drawable/c7z" android:padding="0.0dip" android:layout_height="wrap_content" android:minHeight="108.00px /* @com.tencent.mm:dimen/db */" android:style="@com.tencent.mm:style/j4">
+        <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/qhk" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+          <LinearLayout android:layout_gravity="0x11" android:id="@com.tencent.mm:id/suq" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="0x11" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:src="@com.tencent.mm:raw/icons_outlined_article" android:scaleType="1" android:contentDescription="'切换到菜单' /* @com.tencent.mm:string/axp */" android:iconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+            </com.tencent.mm.ui.widget.imageview.WeImageView>
+            <ImageView android:layout_gravity="0x11" android:background="#1A000000 /* @com.tencent.mm:color/FG_3 */" android:layout_width="1.35px /* @com.tencent.mm:dimen/bd */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */">
+            </ImageView>
+          </LinearLayout>
+          <LinearLayout android:gravity="center" android:layout_gravity="0x11" android:orientation="horizontal" android:paddingTop="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingBottom="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.tencent.mm.ui.widget.cedit.api.MMFlexEditText android:background="@0" android:paddingTop="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingBottom="21.60px /* @com.tencent.mm:dimen/dv */" android:focusable="false" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="108.00px /* @com.tencent.mm:dimen/ac */" android:singleLine="true" android:inputType="0x24001" android:customEdt="com.tencent.mm.ui.widget.cedit.api.MMCustomEditText" android:sysEdt="com.tencent.mm.ui.widget.MMEditText" android:style="@com.tencent.mm:style/ir">
+            </com.tencent.mm.ui.widget.cedit.api.MMFlexEditText>
+            <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/sus" android:layout_width="54.00px /* @com.tencent.mm:dimen/cs */" android:layout_height="54.00px /* @com.tencent.mm:dimen/cs */" android:src="@com.tencent.mm:raw/icons_outlined_error" android:iconColor="#8C000000 /* @com.tencent.mm:color/adg */">
+            </com.tencent.mm.ui.widget.imageview.WeImageView>
+            <TextView android:textColor="#8C000000 /* @com.tencent.mm:color/adg */" android:gravity="center" android:id="@com.tencent.mm:id/sur" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/bl */" android:text="'作者已设置关注7天后才能发消息' /* @com.tencent.mm:string/lsh */">
+            </TextView>
+          </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/qhl" android:paddingTop="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_width="match_parent" android:layout_height="match_parent">
+          <RelativeLayout android:layout_width="wrap_content" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+              <LinearLayout android:gravity="0x51" android:orientation="horizontal" android:id="@com.tencent.mm:id/bpf" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/ntc" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginBottom="10.80px /* @com.tencent.mm:dimen/bl */" android:src="@com.tencent.mm:raw/icons_outlined_article" android:scaleType="1" android:contentDescription="'切换到菜单' /* @com.tencent.mm:string/axp */" android:iconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+                </com.tencent.mm.ui.widget.imageview.WeImageView>
+                <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/kj7" android:visibility="gone" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginBottom="10.80px /* @com.tencent.mm:dimen/bl */" android:src="@com.tencent.mm:raw/icons_outlined_mini_program2" android:scaleType="1" android:contentDescription="'服务按钮' /* @com.tencent.mm:string/axj */" android:iconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+                </com.tencent.mm.ui.widget.imageview.WeImageView>
+                <ImageView android:id="@com.tencent.mm:id/d0v" android:background="#1A000000 /* @com.tencent.mm:color/FG_3 */" android:layout_width="1.35px /* @com.tencent.mm:dimen/bd */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginBottom="10.80px /* @com.tencent.mm:dimen/bl */">
+                </ImageView>
+              </LinearLayout>
+              <com.tencent.mm.ui.widget.imageview.WeImageButton android:id="@com.tencent.mm:id/bpe" android:background="@0" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginBottom="10.80px /* @com.tencent.mm:dimen/bl */" android:src="@com.tencent.mm:raw/icons_outlined_voice" android:scaleType="1" android:minWidth="0.0dip" android:contentDescription="'语音说话与键盘输入切换' /* @com.tencent.mm:string/axl */" android:layout_marginStart="21.60px /* @com.tencent.mm:dimen/dv */" android:btnIconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+              </com.tencent.mm.ui.widget.imageview.WeImageButton>
+            </LinearLayout>
+            <FrameLayout android:id="@com.tencent.mm:id/b0i" android:background="@com.tencent.mm:drawable/my" android:visibility="gone" android:layout_width="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_height="64.80px /* @com.tencent.mm:dimen/cz */" android:layout_marginTop="0.0dip" android:layout_alignParentTop="true" android:layout_marginStart="32.40px /* @com.tencent.mm:dimen/c9 */">
+              <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="0x11" android:id="@com.tencent.mm:id/b0j" android:layout_width="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_height="43.20px /* @com.tencent.mm:dimen/cn */" android:src="@com.tencent.mm:raw/expand_content_filled" android:contentDescription="'进入全屏输入' /* @com.tencent.mm:string/axf */" android:iconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+              </com.tencent.mm.ui.widget.imageview.WeImageView>
+            </FrameLayout>
+          </RelativeLayout>
+          <RelativeLayout android:id="@com.tencent.mm:id/uus" android:clipChildren="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:id="@com.tencent.mm:id/o44" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */">
+              <com.tencent.mm.view.MaxHeightScrollView android:layout_gravity="0x50" android:id="@com.tencent.mm:id/o4q" android:background="@0" android:visibility="visible" android:scrollbars="0x0" android:fadingEdge="0x0" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="405.00px /* @com.tencent.mm:dimen/ab */" android:overScrollMode="2">
+                <LinearLayout android:orientation="horizontal" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+                  <FrameLayout android:layout_gravity="0x10" android:id="@com.tencent.mm:id/s0z" android:visibility="gone" android:clipChildren="false" android:layout_width="108.00px /* @com.tencent.mm:dimen/db */" android:layout_height="108.00px /* @com.tencent.mm:dimen/db */" android:layout_marginRight="27.00px /* @com.tencent.mm:dimen/c8 */" android:contentDescription="'切换私信身份' /* @com.tencent.mm:string/n6d */">
+                    <ImageView android:id="@com.tencent.mm:id/s0y" android:layout_width="108.00px /* @com.tencent.mm:dimen/db */" android:layout_height="108.00px /* @com.tencent.mm:dimen/db */">
+                    </ImageView>
+                    <com.tencent.mm.ui.widget.RoundedCornerFrameLayout android:layout_gravity="0x55" android:id="@com.tencent.mm:id/c7y" android:background="#FFFFFFFF /* @com.tencent.mm:color/f */" android:padding="2.0dip" android:layout_width="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_height="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_marginBottom="-4.0dip" android:layout_marginEnd="-4.0dip" android:cornerRadius="21.60px /* @com.tencent.mm:dimen/dv */">
+                      <com.tencent.mm.ui.widget.imageview.WeImageView android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@com.tencent.mm:raw/icons_outlined_transfer" android:iconColor="#FF07C160 /* @com.tencent.mm:color/m */">
+                      </com.tencent.mm.ui.widget.imageview.WeImageView>
+                    </com.tencent.mm.ui.widget.RoundedCornerFrameLayout>
+                  </FrameLayout>
+                  <LinearLayout android:id="@com.tencent.mm:id/d9e" android:background="@com.tencent.mm:drawable/ahj" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_gravity="0x10" android:id="@com.tencent.mm:id/l5t" android:visibility="gone" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginLeft="10.80px /* @com.tencent.mm:dimen/bl */">
+                    </ImageView>
+                    <com.tencent.mm.ui.widget.cedit.api.MMFlexEditText android:textColor="#E6000000 /* @com.tencent.mm:color/a0c */" android:id="@com.tencent.mm:id/bkk" android:background="@0" android:paddingRight="0.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minHeight="108.00px /* @com.tencent.mm:dimen/ac */" android:singleLine="true" android:layout_weight="1.0" android:inputType="0x24001" android:textCursorDrawable="@com.tencent.mm:drawable/afr" android:customEdt="com.tencent.mm.ui.widget.cedit.api.MMCustomEditText" android:sysEdt="com.tencent.mm.ui.widget.MMEditText" android:style="@com.tencent.mm:style/ir">
+                    </com.tencent.mm.ui.widget.cedit.api.MMFlexEditText>
+                    <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="0x10" android:id="@com.tencent.mm:id/mep" android:visibility="gone" android:layout_width="54.00px /* @com.tencent.mm:dimen/cs */" android:layout_height="54.00px /* @com.tencent.mm:dimen/cs */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:src="@com.tencent.mm:raw/icons_outlined_search" android:iconColor="#4D000000 /* @com.tencent.mm:color/FG_2 */">
+                    </com.tencent.mm.ui.widget.imageview.WeImageView>
+                  </LinearLayout>
+                </LinearLayout>
+              </com.tencent.mm.view.MaxHeightScrollView>
+              <FrameLayout android:id="@com.tencent.mm:id/sw8" android:visibility="gone" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.20px /* @com.tencent.mm:dimen/bn */" android:layout_alignRight="@com.tencent.mm:id/o4q" android:layout_alignBottom="@com.tencent.mm:id/o4q">
+                <com.tencent.mm.ui.widget.RoundedCornerFrameLayout android:layout_gravity="0x5" android:id="@com.tencent.mm:id/sw9" android:layout_width="140.40px /* @com.tencent.mm:dimen/dh */" android:layout_height="match_parent" android:bottomRightCornerRadius="10.80px /* @com.tencent.mm:dimen/ais */" android:topRightCornerRadius="10.80px /* @com.tencent.mm:dimen/ais */">
+                  <View android:layout_gravity="0x50" android:background="@com.tencent.mm:drawable/dgo" android:layout_width="194.40px /* @com.tencent.mm:dimen/dr */" android:layout_height="194.40px /* @com.tencent.mm:dimen/dr */" android:layout_marginRight="-18.0dip" android:layout_marginBottom="-16.0dip">
+                  </View>
+                </com.tencent.mm.ui.widget.RoundedCornerFrameLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="0x55" android:id="@com.tencent.mm:id/we2" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                  <TextView android:textSize="45.90px /* @com.tencent.mm:dimen/r */" android:textColor="#4D000000 /* @com.tencent.mm:color/a84 */" android:id="@com.tencent.mm:id/ww6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="'轻触说话转文字' /* @com.tencent.mm:string/n76 */" android:includeFontPadding="false">
+                  </TextView>
+                  <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/ww5" android:visibility="gone" android:layout_width="32.40px /* @com.tencent.mm:dimen/c9 */" android:layout_height="32.40px /* @com.tencent.mm:dimen/c9 */" android:layout_marginLeft="5.40px /* @com.tencent.mm:dimen/bj */" android:src="@com.tencent.mm:raw/arrow_line_right_regular" android:iconColor="#4D000000 /* @com.tencent.mm:color/a84 */">
+                  </com.tencent.mm.ui.widget.imageview.WeImageView>
+                  <FrameLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:layout_gravity="0x11" android:id="@com.tencent.mm:id/ww4" android:background="@com.tencent.mm:drawable/cye" android:visibility="gone" android:layout_width="75.60px /* @com.tencent.mm:dimen/d1 */" android:layout_height="75.60px /* @com.tencent.mm:dimen/d1 */">
+                    </View>
+                    <com.tencent.mm.pluginsdk.ui.SpeechInputLayout android:layout_gravity="0x11" android:id="@com.tencent.mm:id/we0" android:clipChildren="false" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="108.00px /* @com.tencent.mm:dimen/db */">
+                    </com.tencent.mm.pluginsdk.ui.SpeechInputLayout>
+                  </FrameLayout>
+                </LinearLayout>
+              </FrameLayout>
+            </RelativeLayout>
+            <Button android:textSize="45.90px /* @com.tencent.mm:dimen/ia */" android:textColor="#E5000000 /* @com.tencent.mm:color/FG_0 */" android:gravity="center" android:id="@com.tencent.mm:id/p6x" android:background="@com.tencent.mm:drawable/ahj" android:paddingLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingTop="0.0dip" android:paddingRight="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingBottom="0.0dip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:minHeight="108.00px /* @com.tencent.mm:dimen/ag */" android:text="'按住 说话' /* @com.tencent.mm:string/azr */" android:includeFontPadding="false" android:layout_centerVertical="true" android:soundEffectsEnabled="true" android:contentDescription="'按住说话' /* @com.tencent.mm:string/axo */">
+            </Button>
+          </RelativeLayout>
+          <RelativeLayout android:layout_gravity="0x51" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.tencent.mm.ui.widget.imageview.WeImageButton android:id="@com.tencent.mm:id/bqr" android:background="@0" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginBottom="10.80px /* @com.tencent.mm:dimen/bl */" android:src="@com.tencent.mm:raw/icons_outlined_emoji" android:scaleType="1" android:contentDescription="'表情' /* @com.tencent.mm:string/axk */" android:btnIconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+            </com.tencent.mm.ui.widget.imageview.WeImageButton>
+            <ImageView android:id="@com.tencent.mm:id/bqs" android:visibility="gone" android:layout_alignRight="@com.tencent.mm:id/bqr" android:layout_alignParentTop="true" android:style="@com.tencent.mm:style/ry">
+            </ImageView>
+          </RelativeLayout>
+          <LinearLayout android:layout_gravity="0x51" android:orientation="vertical" android:id="@com.tencent.mm:id/bqn" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:gravity="0x30" android:id="@com.tencent.mm:id/bs5" android:visibility="gone" android:style="@com.tencent.mm:style/ey">
+            </TextView>
+            <RelativeLayout android:gravity="center" android:layout_gravity="0x11" android:id="@com.tencent.mm:id/svz" android:paddingLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:paddingRight="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_width="wrap_content" android:layout_height="wrap_content">
+              <com.tencent.mm.ui.widget.imageview.WeImageButton android:gravity="center" android:layout_gravity="0x11" android:id="@com.tencent.mm:id/bjz" android:background="@0" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:layout_marginBottom="10.80px /* @com.tencent.mm:dimen/bl */" android:src="@com.tencent.mm:drawable/b89" android:scaleType="1" android:layout_centerInParent="true" android:btnIconColor="#E5000000 /* @com.tencent.mm:color/FG_0 */">
+              </com.tencent.mm.ui.widget.imageview.WeImageButton>
+              <ImageView android:id="@com.tencent.mm:id/bk0" android:visibility="gone" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:layout_alignRight="@com.tencent.mm:id/bjz" android:layout_alignParentTop="true" android:style="@com.tencent.mm:style/ry">
+              </ImageView>
+              <Button android:layout_gravity="0x10" android:id="@com.tencent.mm:id/bql" android:paddingLeft="0.0dip" android:paddingRight="0.0dip" android:visibility="gone" android:layout_width="162.00px /* @com.tencent.mm:dimen/ae */" android:layout_height="86.40px /* @com.tencent.mm:dimen/ad */" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:layout_marginRight="5.40px /* @com.tencent.mm:dimen/bj */" android:layout_marginBottom="10.80px /* @com.tencent.mm:dimen/bl */" android:minWidth="162.00px /* @com.tencent.mm:dimen/ae */" android:text="'发送' /* @com.tencent.mm:string/b5y */" android:layout_centerInParent="true" android:style="@com.tencent.mm:style/ks">
+              </Button>
+            </RelativeLayout>
+          </LinearLayout>
+        </LinearLayout>
+      </LinearLayout>
+      <LinearLayout android:orientation="horizontal" android:id="@com.tencent.mm:id/jtw" android:background="@com.tencent.mm:drawable/apt" android:focusable="true" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginTop="10.80px /* @com.tencent.mm:dimen/bl */" android:layout_marginRight="21.60px /* @com.tencent.mm:dimen/dv */" android:minHeight="64.80px /* @com.tencent.mm:dimen/cz */">
+        <LinearLayout android:id="@com.tencent.mm:id/vw2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+          <TextView android:textSize="37.80px /* @com.tencent.mm:dimen/b3 */" android:textColor="#8C000000 /* @com.tencent.mm:color/ji */" android:ellipsize="3" android:gravity="0x13" android:id="@com.tencent.mm:id/jtu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.20px /* @com.tencent.mm:dimen/bn */" android:layout_marginBottom="16.20px /* @com.tencent.mm:dimen/bn */" android:maxLines="2" android:includeFontPadding="false" android:layout_marginStart="32.40px /* @com.tencent.mm:dimen/c9 */">
+          </TextView>
+          <FrameLayout android:layout_gravity="0x10" android:id="@com.tencent.mm:id/jts" android:visibility="gone" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_marginTop="16.20px /* @com.tencent.mm:dimen/bn */" android:layout_marginBottom="16.20px /* @com.tencent.mm:dimen/bn */" android:layout_marginStart="21.60px /* @com.tencent.mm:dimen/dv */" android:layout_marginEnd="40.50px /* @com.tencent.mm:dimen/cb */">
+            <ImageView android:id="@com.tencent.mm:id/jtt" android:visibility="gone" android:layout_width="86.40px /* @com.tencent.mm:dimen/d7 */" android:layout_height="86.40px /* @com.tencent.mm:dimen/d7 */" android:scaleType="6" android:adjustViewBounds="true" android:layout_centerVertical="true">
+            </ImageView>
+            <ImageView android:layout_gravity="0x11" android:id="@com.tencent.mm:id/jtx" android:background="@0" android:layout_width="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_height="43.20px /* @com.tencent.mm:dimen/cn */">
+            </ImageView>
+          </FrameLayout>
+        </LinearLayout>
+        <FrameLayout android:id="@com.tencent.mm:id/vdu" android:paddingLeft="32.40px /* @com.tencent.mm:dimen/c9 */" android:paddingRight="37.80px /* @com.tencent.mm:dimen/ca */" android:layout_width="wrap_content" android:layout_height="match_parent">
+          <com.tencent.mm.ui.widget.imageview.WeImageView android:layout_gravity="0x10" android:id="@com.tencent.mm:id/jtv" android:clickable="false" android:duplicateParentState="true" android:layout_width="43.20px /* @com.tencent.mm:dimen/cn */" android:layout_height="43.20px /* @com.tencent.mm:dimen/cn */" android:src="@com.tencent.mm:raw/icons_filled_close2" android:scaleType="3" android:contentDescription="'清除' /* @com.tencent.mm:string/b91 */" android:iconColor="#FFB2B2B2 /* @com.tencent.mm:color/BW_70 */">
+          </com.tencent.mm.ui.widget.imageview.WeImageView>
+        </FrameLayout>
+      </LinearLayout>
+    </LinearLayout>
+    <View android:layout_width="0.0dip" android:layout_height="21.60px /* @com.tencent.mm:dimen/dv */">
+    </View>
+    <View android:id="@com.tencent.mm:id/u_" android:layout_width="match_parent" android:layout_height="0.0dip" android:importantForAccessibility="2">
+    </View>
+    <com.tencent.mm.pluginsdk.ui.chat.ChatFooterBottom android:layout_gravity="0x11" android:orientation="horizontal" android:id="@com.tencent.mm:id/bkc" android:layout_width="match_parent" android:layout_height="1080.00px /* @com.tencent.mm:dimen/w7 */">
+      <com.tencent.mm.pluginsdk.ui.chat.AppPanel android:id="@com.tencent.mm:id/bhm" android:background="@com.tencent.mm:drawable/c7z" android:layout_width="match_parent" android:layout_height="wrap_content">
+      </com.tencent.mm.pluginsdk.ui.chat.AppPanel>
+      <TextView android:textColor="#8C000000 /* @com.tencent.mm:color/jj */" android:gravity="center" android:layout_gravity="0x51" android:id="@com.tencent.mm:id/bhn" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="32.0dip" android:layout_marginBottom="16.0dip" android:maxLines="1" android:singleLine="true" android:style="@com.tencent.mm:style/vr">
+      </TextView>
+    </com.tencent.mm.pluginsdk.ui.chat.ChatFooterBottom>
+  </LinearLayout>
+</RelativeLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [FrameLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/c46 (0x7f0e1660) -->
+<FrameLayout android:background="@0" android:layout_width="match_parent" android:layout_height="match_parent">
+  <com.tencent.mm.plugin.multitask.ui.panel.MultiTaskContainerView android:id="@com.tencent.mm:id/jxo" android:paddingRight="36.0dip" android:layout_width="match_parent" android:layout_height="match_parent">
+  </com.tencent.mm.plugin.multitask.ui.panel.MultiTaskContainerView>
+</FrameLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [FrameLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/c47 (0x7f0e1661) -->
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+  <com.tencent.mm.plugin.multitask.ui.MultiTaskPanelContainer android:id="@com.tencent.mm:id/jv6" android:layout_width="match_parent" android:layout_height="match_parent">
+  </com.tencent.mm.plugin.multitask.ui.MultiTaskPanelContainer>
+</FrameLayout>
+==================================================
+
+==================================================
+[+] 发现控件 [LinearLayout] 关联的原始 XML 布局:
+<!-- 原始布局文件: com.tencent.mm:layout/c45 (0x7f0e165f) -->
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+  <RelativeLayout android:id="@com.tencent.mm:id/jxt" android:layout_width="match_parent" android:layout_height="48.0dip">
+    <com.tencent.mm.ui.widget.MMTextView android:textSize="17.0dip" android:textColor="#FFFFFFFF /* @com.tencent.mm:color/an */" android:gravity="left" android:id="@com.tencent.mm:id/jxu" android:paddingLeft="20.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="'浮窗' /* @com.tencent.mm:string/h0x */" android:layout_centerVertical="true">
+    </com.tencent.mm.ui.widget.MMTextView>
+    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="@com.tencent.mm:id/jxs" android:paddingLeft="8.0dip" android:paddingRight="16.0dip" android:layout_width="151.20px /* @com.tencent.mm:dimen/dj */" android:layout_height="64.80px /* @com.tencent.mm:dimen/cz */" android:src="@com.tencent.mm:raw/icons_filled_back2" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:iconColor="#FFB2B2B2 /* @com.tencent.mm:color/BW_70 */">
+    </com.tencent.mm.ui.widget.imageview.WeImageView>
+    <com.tencent.mm.ui.widget.MMTextView android:textSize="12.0dip" android:textColor="#4CFFFFFF /* @com.tencent.mm:color/zi */" android:id="@com.tencent.mm:id/jkv" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="'可滑动返回到聊天' /* @com.tencent.mm:string/gvf */" android:layout_toLeftOf="@com.tencent.mm:id/jxs" android:layout_centerVertical="true">
+    </com.tencent.mm.ui.widget.MMTextView>
+  </RelativeLayout>
+  <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="43.20px /* @com.tencent.mm:dimen/a74 */">
+    <com.tencent.mm.plugin.multitask.ui.panel.MultiTaskCoordinatorLayout android:orientation="vertical" android:id="@com.tencent.mm:id/jxq" android:layout_width="match_parent" android:layout_height="match_parent">
+      <com.tencent.mm.plugin.multitask.ui.panel.OverScrollMultiTaskRecyclerView android:id="@com.tencent.mm:id/jxp" android:paddingLeft="14.0dip" android:paddingRight="14.0dip" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent">
+      </com.tencent.mm.plugin.multitask.ui.panel.OverScrollMultiTaskRecyclerView>
+    </com.tencent.mm.plugin.multitask.ui.panel.MultiTaskCoordinatorLayout>
+    <View android:id="@com.tencent.mm:id/jv9" android:layout_width="wrap_content" android:layout_height="wrap_content">
+    </View>
+  </FrameLayout>
+</LinearLayout>
+==================================================
+

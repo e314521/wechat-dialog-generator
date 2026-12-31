@@ -1,0 +1,309 @@
+<com.android.internal.policy.DecorView android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+  <android.widget.LinearLayout android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+    <com.tencent.mm.ui.HomeUI$FitSystemWindowLayoutView android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+      <android.widget.FrameLayout android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+      </android.widget.FrameLayout>
+      <fs3.e android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+        <android.widget.FrameLayout android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+          <android.widget.FrameLayout android:id="com.tencent.mm:id/v0d" size="1080x2400" padding="0,0,0,0">
+            <com.tencent.mm.ui.tools.TestTimeForChatting android:id="com.tencent.mm:id/bks" size="1080x2400" padding="0,0,0,0">
+              <com.tencent.mm.ui.widget.SwipeBackLayout android:id="com.tencent.mm:id/nsv" size="1080x2400" padding="0,0,0,0">
+                <com.tencent.mm.ui.FrostedContentView android:id="com.tencent.mm:id/jlt" size="1080x2400" padding="0,0,0,0">
+                  <android.widget.RelativeLayout android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+                    <com.tencent.mm.pluginsdk.ui.chat.ChattingUILayout android:id="com.tencent.mm:id/bkb" size="1080x2400" padding="0,104,0,44">
+                      <androidx.appcompat.widget.ActionBarContainer android:id="com.tencent.mm:id/ei" size="1080x130" padding="0,0,0,0">
+                        <androidx.appcompat.widget.Toolbar android:id="com.tencent.mm:id/ef" size="1080x130" padding="0,0,0,0">
+                          <androidx.appcompat.widget.ActionMenuView android:id="NO_ID" size="0x130" padding="0,0,0,0" />
+                          <android.widget.RelativeLayout android:id="com.tencent.mm:id/cob" size="1080x130" padding="0,0,0,0">
+                            <android.widget.LinearLayout android:id="NO_ID" size="86x130" padding="0,0,0,0">
+                              <android.widget.LinearLayout android:id="com.tencent.mm:id/actionbar_up_indicator" size="86x130" padding="0,0,0,0">
+                                <com.tencent.mm.ui.widget.imageview.WeImageView android:id="com.tencent.mm:id/a4p" size="86x130" padding="43,0,11,0" />
+                              </android.widget.LinearLayout>
+                            </android.widget.LinearLayout>
+                            <android.widget.LinearLayout android:id="com.tencent.mm:id/gp" size="451x130" padding="151,0,151,0">
+                              <android.widget.LinearLayout android:id="com.tencent.mm:id/obq" size="149x61" padding="0,0,0,0">
+                                <android.widget.LinearLayout android:id="com.tencent.mm:id/obp" size="149x61" padding="0,0,0,0">
+                                  <android.widget.TextView android:id="com.tencent.mm:id/obn" size="138x61" padding="0,0,0,0" android:text="青成朱" android:textSize="46px" />
+                                  <android.widget.TextView android:id="com.tencent.mm:id/obr" size="0x51" padding="0,0,0,0" android:textSize="38px" />
+                                </android.widget.LinearLayout>
+                              </android.widget.LinearLayout>
+                              <android.widget.LinearLayout android:id="com.tencent.mm:id/nqu" size="0x0" padding="0,0,0,0">
+                              </android.widget.LinearLayout>
+                            </android.widget.LinearLayout>
+                            <android.widget.LinearLayout android:id="com.tencent.mm:id/coz" size="151x130" padding="0,0,0,0">
+                              <android.widget.LinearLayout android:id="com.tencent.mm:id/coy" size="151x130" padding="0,0,0,0">
+                                <android.widget.LinearLayout android:id="NO_ID" size="151x130" padding="0,0,0,0">
+                                  <android.widget.RelativeLayout android:id="NO_ID" size="0x0" padding="0,0,0,0">
+                                  </android.widget.RelativeLayout>
+                                  <android.widget.RelativeLayout android:id="NO_ID" size="151x130" padding="0,0,0,0">
+                                    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="com.tencent.mm:id/fq" size="151x130" padding="43,0,43,0" />
+                                  </android.widget.RelativeLayout>
+                                </android.widget.LinearLayout>
+                              </android.widget.LinearLayout>
+                            </android.widget.LinearLayout>
+                          </android.widget.RelativeLayout>
+                        </androidx.appcompat.widget.Toolbar>
+                      </androidx.appcompat.widget.ActionBarContainer>
+                      <android.widget.FrameLayout android:id="com.tencent.mm:id/bqh" size="1080x2122" padding="0,0,0,0">
+                        <com.tencent.mm.pluginsdk.ui.chat.ChattingScrollLayout android:id="com.tencent.mm:id/bqg" size="1080x2122" padding="0,0,0,0">
+                          <com.tencent.mm.pluginsdk.ui.chat.ChattingContent android:id="com.tencent.mm:id/bki" size="1080x1969" padding="0,0,0,0">
+                            <android.widget.FrameLayout android:id="com.tencent.mm:id/bk_" size="1080x1969" padding="0,0,0,0">
+                              <com.tencent.mm.ui.chatting.ChattingImageBGView android:id="com.tencent.mm:id/bka" size="1080x1969" padding="0,0,0,0" />
+                            </android.widget.FrameLayout>
+                            <com.tencent.mm.ui.widget.pulldown.MMWeUIBounceView android:id="com.tencent.mm:id/vcg" size="1080x1969" padding="0,0,0,0">
+                              <androidx.core.widget.NestedScrollView android:id="NO_ID" size="1080x1969" padding="0,0,0,0">
+                                <android.widget.LinearLayout android:id="NO_ID" size="1080x0" padding="0,0,0,0" />
+                              </androidx.core.widget.NestedScrollView>
+                              <android.widget.FrameLayout android:id="NO_ID" size="1080x1969" padding="0,0,0,0">
+                                <com.tencent.mm.ui.chatting.view.MMChattingListView android:id="com.tencent.mm:id/bm6" size="1080x1969" padding="0,0,0,0">
+                                  <android.widget.LinearLayout android:id="NO_ID" size="1080x125" padding="0,0,0,0">
+                                  </android.widget.LinearLayout>
+                                  <com.tencent.mm.pluginsdk.ui.tools.ScrollControlRecyclerView android:id="com.tencent.mm:id/bp0" size="1080x1969" padding="0,0,0,16">
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x143" padding="0,0,0,0">
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x143" padding="16,0,16,0">
+                                        <android.view.View android:id="NO_ID" size="676x0" padding="0,0,0,0" />
+                                        <android.widget.LinearLayout android:id="NO_ID" size="216x111" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="216x111" padding="0,0,0,0">
+                                            <android.widget.LinearLayout android:id="NO_ID" size="216x111" padding="0,0,0,0">
+                                              <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="216x111" padding="32,22,46,22" />
+                                            </android.widget.LinearLayout>
+                                          </android.widget.LinearLayout>
+                                        </android.widget.LinearLayout>
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x297" padding="0,0,0,0">
+                                      <com.tencent.mm.view.x2c.X2CTextView android:id="com.tencent.mm:id/br1" size="269x154" padding="0,62,0,48" android:text="12月24日 上午9:52" android:textSize="32px" />
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x143" padding="16,0,16,0">
+                                        <android.view.View android:id="NO_ID" size="136x0" padding="0,0,0,0" />
+                                        <android.widget.LinearLayout android:id="NO_ID" size="756x111" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="756x111" padding="0,0,0,0">
+                                            <android.widget.LinearLayout android:id="NO_ID" size="756x111" padding="0,0,0,0">
+                                              <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="756x111" padding="32,22,46,22" />
+                                            </android.widget.LinearLayout>
+                                          </android.widget.LinearLayout>
+                                        </android.widget.LinearLayout>
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x297" padding="0,0,0,0">
+                                      <com.tencent.mm.view.x2c.X2CTextView android:id="com.tencent.mm:id/br1" size="284x154" padding="0,62,0,48" android:text="12月24日 上午10:02" android:textSize="32px" />
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x143" padding="16,0,16,0">
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                        <android.widget.LinearLayout android:id="NO_ID" size="630x111" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="630x111" padding="0,0,0,0">
+                                            <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="630x111" padding="46,22,32,22" />
+                                          </android.widget.LinearLayout>
+                                          <android.widget.RelativeLayout android:id="NO_ID" size="0x0" padding="0,0,0,0">
+                                          </android.widget.RelativeLayout>
+                                          <android.widget.LinearLayout android:id="NO_ID" size="619x0" padding="0,0,0,0">
+                                            <android.view.View android:id="NO_ID" size="619x0" padding="0,0,0,0" />
+                                          </android.widget.LinearLayout>
+                                          <android.widget.FrameLayout android:id="NO_ID" size="14x0" padding="14,0,0,0">
+                                          </android.widget.FrameLayout>
+                                        </android.widget.LinearLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x297" padding="0,0,0,0">
+                                      <com.tencent.mm.view.x2c.X2CTextView android:id="com.tencent.mm:id/br1" size="284x154" padding="0,62,0,48" android:text="12月24日 上午10:36" android:textSize="32px" />
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x143" padding="16,0,16,0">
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                        <android.widget.LinearLayout android:id="NO_ID" size="170x111" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="170x111" padding="0,0,0,0">
+                                            <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="170x111" padding="46,22,32,22" />
+                                          </android.widget.LinearLayout>
+                                          <android.widget.RelativeLayout android:id="NO_ID" size="0x0" padding="0,0,0,0">
+                                          </android.widget.RelativeLayout>
+                                          <android.widget.LinearLayout android:id="NO_ID" size="159x0" padding="0,0,0,0">
+                                            <android.view.View android:id="NO_ID" size="159x0" padding="0,0,0,0" />
+                                          </android.widget.LinearLayout>
+                                          <android.widget.FrameLayout android:id="NO_ID" size="14x0" padding="14,0,0,0">
+                                          </android.widget.FrameLayout>
+                                        </android.widget.LinearLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x143" padding="0,0,0,0">
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x143" padding="16,0,16,0">
+                                        <android.view.View android:id="NO_ID" size="538x0" padding="0,0,0,0" />
+                                        <android.widget.LinearLayout android:id="NO_ID" size="354x111" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="354x111" padding="0,0,0,0">
+                                            <android.widget.LinearLayout android:id="NO_ID" size="354x111" padding="0,0,0,0">
+                                              <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="354x111" padding="32,22,46,22" />
+                                            </android.widget.LinearLayout>
+                                          </android.widget.LinearLayout>
+                                        </android.widget.LinearLayout>
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x364" padding="0,0,0,0">
+                                      <com.tencent.mm.view.x2c.X2CTextView android:id="com.tencent.mm:id/br1" size="263x154" padding="0,62,0,48" android:text="12月24日 下午2:13" android:textSize="32px" />
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x210" padding="16,0,16,0">
+                                        <android.view.View android:id="NO_ID" size="136x0" padding="0,0,0,0" />
+                                        <android.widget.LinearLayout android:id="NO_ID" size="756x178" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="756x178" padding="0,0,0,0">
+                                            <android.widget.LinearLayout android:id="NO_ID" size="756x178" padding="0,0,0,0">
+                                              <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="756x178" padding="32,22,46,22" />
+                                            </android.widget.LinearLayout>
+                                          </android.widget.LinearLayout>
+                                        </android.widget.LinearLayout>
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x297" padding="0,0,0,0">
+                                      <com.tencent.mm.view.x2c.X2CTextView android:id="com.tencent.mm:id/br1" size="271x154" padding="0,62,0,48" android:text="12月24日 下午3:38" android:textSize="32px" />
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x143" padding="16,0,16,0">
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                        <android.widget.LinearLayout android:id="NO_ID" size="170x111" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="170x111" padding="0,0,0,0">
+                                            <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="170x111" padding="46,22,32,22" />
+                                          </android.widget.LinearLayout>
+                                          <android.widget.RelativeLayout android:id="NO_ID" size="0x0" padding="0,0,0,0">
+                                          </android.widget.RelativeLayout>
+                                          <android.widget.LinearLayout android:id="NO_ID" size="159x0" padding="0,0,0,0">
+                                            <android.view.View android:id="NO_ID" size="159x0" padding="0,0,0,0" />
+                                          </android.widget.LinearLayout>
+                                          <android.widget.FrameLayout android:id="NO_ID" size="14x0" padding="14,0,0,0">
+                                          </android.widget.FrameLayout>
+                                        </android.widget.LinearLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                    <com.tencent.mm.ui.chatting.viewitems.kh android:id="com.tencent.mm:id/bn1" size="1080x143" padding="0,0,0,0">
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bkj" size="1080x143" padding="16,0,16,0">
+                                        <android.view.View android:id="NO_ID" size="558x0" padding="0,0,0,0" />
+                                        <android.widget.LinearLayout android:id="NO_ID" size="334x111" padding="0,0,0,0">
+                                          <android.widget.LinearLayout android:id="NO_ID" size="334x111" padding="0,0,0,0">
+                                            <android.widget.LinearLayout android:id="NO_ID" size="334x111" padding="0,0,0,0">
+                                              <com.tencent.mm.ui.widget.MMNeat7extView android:id="com.tencent.mm:id/bkl" size="334x111" padding="32,22,46,22" />
+                                            </android.widget.LinearLayout>
+                                          </android.widget.LinearLayout>
+                                        </android.widget.LinearLayout>
+                                        <com.tencent.mm.ui.base.MaskLayout android:id="com.tencent.mm:id/bk4" size="140x140" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.chatting.view.ChattingAvatarImageView android:id="com.tencent.mm:id/bk1" size="140x140" padding="16,16,16,16" />
+                                          <android.view.View android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                          <android.widget.ImageView android:id="NO_ID" size="140x140" padding="0,0,0,0" />
+                                        </com.tencent.mm.ui.base.MaskLayout>
+                                      </android.widget.LinearLayout>
+                                    </com.tencent.mm.ui.chatting.viewitems.kh>
+                                  </com.tencent.mm.pluginsdk.ui.tools.ScrollControlRecyclerView>
+                                  <android.widget.LinearLayout android:id="NO_ID" size="1080x125" padding="0,0,0,0">
+                                  </android.widget.LinearLayout>
+                                </com.tencent.mm.ui.chatting.view.MMChattingListView>
+                              </android.widget.FrameLayout>
+                            </com.tencent.mm.ui.widget.pulldown.MMWeUIBounceView>
+                            <android.widget.FrameLayout android:id="com.tencent.mm:id/bl0" size="1080x1969" padding="0,0,0,0" />
+                            <android.widget.FrameLayout android:id="com.tencent.mm:id/jln" size="1080x1969" padding="0,0,0,0" />
+                            <android.widget.LinearLayout android:id="com.tencent.mm:id/bk8" size="1080x0" padding="0,0,0,0">
+                              <android.widget.LinearLayout android:id="NO_ID" size="1080x0" padding="0,0,0,0" />
+                            </android.widget.LinearLayout>
+                          </com.tencent.mm.pluginsdk.ui.chat.ChattingContent>
+                          <com.tencent.mm.pluginsdk.ui.chat.ChatFooter android:id="com.tencent.mm:id/k52" size="1080x1128" padding="0,0,0,0">
+                            <android.widget.RelativeLayout android:id="com.tencent.mm:id/bfp" size="1080x1128" padding="0,0,0,0">
+                              <android.widget.LinearLayout android:id="com.tencent.mm:id/blr" size="1080x0" padding="0,0,0,0">
+                              </android.widget.LinearLayout>
+                              <android.widget.LinearLayout android:id="com.tencent.mm:id/bl8" size="1080x1128" padding="0,0,0,0">
+                                <android.widget.LinearLayout android:id="com.tencent.mm:id/sup" size="1080x131" padding="0,0,0,0">
+                                  <android.widget.LinearLayout android:id="com.tencent.mm:id/bl9" size="1080x131" padding="0,1,0,0">
+                                    <android.widget.LinearLayout android:id="com.tencent.mm:id/qhl" size="1080x130" padding="0,22,0,0">
+                                      <android.widget.RelativeLayout android:id="NO_ID" size="108x108" padding="0,0,0,0">
+                                        <android.widget.LinearLayout android:id="NO_ID" size="108x97" padding="0,0,0,0">
+                                          <com.tencent.mm.ui.widget.imageview.WeImageButton android:id="com.tencent.mm:id/bpe" size="86x86" padding="0,0,0,0" />
+                                        </android.widget.LinearLayout>
+                                      </android.widget.RelativeLayout>
+                                      <android.widget.RelativeLayout android:id="com.tencent.mm:id/uus" size="756x108" padding="0,0,0,0">
+                                        <android.widget.RelativeLayout android:id="com.tencent.mm:id/o44" size="712x108" padding="0,0,0,0">
+                                          <com.tencent.mm.view.MaxHeightScrollView android:id="com.tencent.mm:id/o4q" size="712x108" padding="0,0,0,0">
+                                            <android.widget.LinearLayout android:id="NO_ID" size="712x108" padding="0,0,0,0">
+                                              <android.widget.LinearLayout android:id="com.tencent.mm:id/d9e" size="712x108" padding="0,0,0,0">
+                                                <com.tencent.mm.ui.widget.cedit.api.MMFlexEditText android:id="com.tencent.mm:id/bkk" size="712x108" padding="0,0,0,0">
+                                                  <com.tencent.mm.ui.widget.MMEditText android:id="com.tencent.mm:id/bkk" size="712x108" padding="22,22,22,22" android:hint="可按住 转文字" android:textSize="46px" />
+                                                </com.tencent.mm.ui.widget.cedit.api.MMFlexEditText>
+                                              </android.widget.LinearLayout>
+                                            </android.widget.LinearLayout>
+                                          </com.tencent.mm.view.MaxHeightScrollView>
+                                        </android.widget.RelativeLayout>
+                                      </android.widget.RelativeLayout>
+                                      <android.widget.RelativeLayout android:id="NO_ID" size="86x97" padding="0,0,0,0">
+                                        <com.tencent.mm.ui.widget.imageview.WeImageButton android:id="com.tencent.mm:id/bqr" size="86x86" padding="0,0,0,0" />
+                                      </android.widget.RelativeLayout>
+                                      <android.widget.LinearLayout android:id="com.tencent.mm:id/bqn" size="130x108" padding="0,0,0,0">
+                                        <android.widget.RelativeLayout android:id="com.tencent.mm:id/svz" size="130x108" padding="22,0,22,0">
+                                          <com.tencent.mm.ui.widget.imageview.WeImageButton android:id="com.tencent.mm:id/bjz" size="86x86" padding="0,0,0,0" />
+                                        </android.widget.RelativeLayout>
+                                      </android.widget.LinearLayout>
+                                    </android.widget.LinearLayout>
+                                  </android.widget.LinearLayout>
+                                </android.widget.LinearLayout>
+                                <android.view.View android:id="NO_ID" size="0x22" padding="0,0,0,0" />
+                                <android.view.View android:id="com.tencent.mm:id/u_" size="1080x0" padding="0,0,0,0" />
+                              </android.widget.LinearLayout>
+                            </android.widget.RelativeLayout>
+                          </com.tencent.mm.pluginsdk.ui.chat.ChatFooter>
+                        </com.tencent.mm.pluginsdk.ui.chat.ChattingScrollLayout>
+                        <com.tencent.mm.magicbrush.plugin.emoji.ui.MEHolderView android:id="com.tencent.mm:id/bls" size="1080x2122" padding="0,0,0,0" />
+                      </android.widget.FrameLayout>
+                    </com.tencent.mm.pluginsdk.ui.chat.ChattingUILayout>
+                  </android.widget.RelativeLayout>
+                </com.tencent.mm.ui.FrostedContentView>
+              </com.tencent.mm.ui.widget.SwipeBackLayout>
+            </com.tencent.mm.ui.tools.TestTimeForChatting>
+          </android.widget.FrameLayout>
+        </android.widget.FrameLayout>
+        <android.widget.FrameLayout android:id="NO_ID" size="2063x2400" padding="0,0,0,0">
+          <android.widget.FrameLayout android:id="NO_ID" size="2063x2400" padding="0,0,983,0">
+            <com.tencent.mm.plugin.multitask.ui.panel.MultiTaskContainerView android:id="com.tencent.mm:id/jxo" size="1080x2400" padding="0,0,97,0" />
+            <android.widget.FrameLayout android:id="NO_ID" size="1080x2400" padding="0,0,0,0">
+              <com.tencent.mm.plugin.multitask.ui.MultiTaskPanelContainer android:id="com.tencent.mm:id/jv6" size="1080x2400" padding="0,0,0,0">
+                <android.widget.LinearLayout android:id="NO_ID" size="1080x2400" padding="0,0,97,0">
+                  <android.widget.RelativeLayout android:id="com.tencent.mm:id/jxt" size="983x130" padding="0,0,0,0">
+                    <com.tencent.mm.ui.widget.MMTextView android:id="com.tencent.mm:id/jxu" size="146x62" padding="54,0,0,0" android:text="浮窗" android:textSize="46px" />
+                    <com.tencent.mm.ui.widget.imageview.WeImageView android:id="com.tencent.mm:id/jxs" size="151x65" padding="22,0,43,0" />
+                  </android.widget.RelativeLayout>
+                  <android.widget.FrameLayout android:id="NO_ID" size="983x2123" padding="0,0,0,0">
+                    <com.tencent.mm.plugin.multitask.ui.panel.MultiTaskCoordinatorLayout android:id="com.tencent.mm:id/jxq" size="983x2123" padding="0,0,0,0">
+                      <com.tencent.mm.plugin.multitask.ui.panel.OverScrollMultiTaskRecyclerView android:id="com.tencent.mm:id/jxp" size="983x2123" padding="38,0,38,0">
+                        <android.widget.FrameLayout android:id="NO_ID" size="907x0" padding="0,0,0,0" />
+                      </com.tencent.mm.plugin.multitask.ui.panel.OverScrollMultiTaskRecyclerView>
+                    </com.tencent.mm.plugin.multitask.ui.panel.MultiTaskCoordinatorLayout>
+                    <android.view.View android:id="com.tencent.mm:id/jv9" size="422x562" padding="0,0,0,0" />
+                  </android.widget.FrameLayout>
+                </android.widget.LinearLayout>
+              </com.tencent.mm.plugin.multitask.ui.MultiTaskPanelContainer>
+            </android.widget.FrameLayout>
+          </android.widget.FrameLayout>
+        </android.widget.FrameLayout>
+      </fs3.e>
+    </com.tencent.mm.ui.HomeUI$FitSystemWindowLayoutView>
+  </android.widget.LinearLayout>
+  <android.view.View android:id="android:id/statusBarBackground" size="1080x104" padding="0,0,0,0" />
+  <android.view.View android:id="android:id/navigationBarBackground" size="1080x44" padding="0,0,0,0" />
+  <android.view.View android:id="NO_ID" size="0x0" padding="0,0,0,0" />
+  <android.view.View android:id="NO_ID" size="0x0" padding="0,0,0,0" />
+</com.android.internal.policy.DecorView>
