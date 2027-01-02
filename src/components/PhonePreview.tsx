@@ -141,6 +141,7 @@ function ChatBubble({ msg, messageNumber, user, userIndex, isSelf, isGroup, self
       <div className="wc-face">
         <img src={avatarSrc} alt={user.name} />
       </div>
+      
       <div className="wc-body">
         {!isSelf && isGroup && <div className="wc-nick">{user.name}</div>}
         {renderContent()}

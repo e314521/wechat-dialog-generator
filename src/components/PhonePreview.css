@@ -1,12 +1,14 @@
-.wc-phone-wrap * {
+/*.wc-phone-wrap * {
   outline: 1px solid red !important;
 }
-/* Phone container - scaled from 1125x2436 to 375x812 */
+
+ Phone container - scaled from 1125x2436 to 375x812 */
 .wc-phone-scale-wrap {
   position: sticky;
   top: 84px;
   flex-shrink: 0;
 }
+
 .wc-phone-wrap {
   width: 375px;
   height: 812px;
@@ -16,14 +18,16 @@
     0 0 0 2px #2c2c2e,
     0 0 0 5px #1a1a1c,
     0 0 0 6px #3a3a3c,
-    0 20px 60px rgba(0,0,0,0.25),
-    0 8px 24px rgba(0,0,0,0.12);
+    0 20px 60px rgba(0, 0, 0, 0.25),
+    0 8px 24px rgba(0, 0, 0, 0.12);
   background: #1a1a1c;
 }
+
 .wc-phone-content {
   transform: scale(0.33333333);
   transform-origin: 0 0;
 }
+
 .wc-phone {
   width: var(--wc-phone-width, 1125px);
   height: var(--wc-phone-height, 2436px);
@@ -36,7 +40,11 @@
   display: flex;
   flex-direction: column;
 }
-.wc-phone::-webkit-scrollbar { width: 0; display: none; }
+
+.wc-phone::-webkit-scrollbar {
+  width: 0;
+  display: none;
+}
 
 /* Top area */
 .wc-phone-top {
@@ -44,6 +52,7 @@
   z-index: 99;
   background: #ededed;
 }
+
 .wc-phone-top::after {
   content: '';
   position: absolute;
@@ -61,24 +70,28 @@
   align-items: center;
   padding: 0 43px 0 95px;
 }
+
 .wc-time {
   font-size: 45px;
   flex: 1;
   font-weight: 600;
   letter-spacing: 1px;
 }
+
 .wc-signal-group {
   display: flex;
   align-items: flex-end;
   gap: 18px;
   height: 36px;
 }
+
 .wc-status-icons {
   display: flex;
   align-items: flex-end;
   gap: 18px;
   height: 36px;
 }
+
 .wc-official-signal,
 .wc-official-wifi {
   display: block;
@@ -86,14 +99,17 @@
   position: relative;
   overflow: hidden;
 }
+
 .wc-official-signal-single {
   width: 60px;
   height: 36px;
 }
+
 .wc-official-signal-dual {
   width: 48px;
   height: 36px;
 }
+
 .wc-official-signal img {
   position: absolute;
   width: 148px;
@@ -101,42 +117,52 @@
   max-width: none;
   filter: brightness(0);
 }
+
 .wc-official-signal-single img {
   left: -44px;
   top: -10px;
 }
+
 .wc-official-signal-dual img {
   width: 118.4px;
   height: 48px;
   left: -33.6px;
   top: -5.6px;
 }
+
 .wc-official-signal-base {
   opacity: 0.25;
 }
+
 .wc-official-signal-active {
   position: absolute;
   left: 0;
   overflow: hidden;
 }
+
 .wc-official-signal-primary {
   top: 0;
   height: 100%;
 }
+
 .wc-official-signal-dual .wc-official-signal-primary {
   height: 50%;
 }
+
 .wc-official-signal-secondary {
   top: 50%;
   height: 50%;
 }
+
 .wc-official-signal-secondary img {
   top: -23.6px;
 }
+
 .wc-official-wifi {
   width: 49px;
   height: 36px;
 }
+
 .wc-official-wifi img {
   position: absolute;
   width: 90px;
@@ -146,6 +172,7 @@
   top: 0;
   filter: brightness(0);
 }
+
 .wc-battery-wrap {
   box-sizing: border-box;
   width: 75px;
@@ -157,11 +184,13 @@
   background-size: 75px 36px;
   flex: 0 0 auto;
 }
+
 .wc-battery-level {
   display: block;
   width: 100%;
   height: 22px;
 }
+
 .wc-battery-level i {
   display: block;
   height: 22px;
@@ -170,26 +199,31 @@
   background: #000;
   transition: width 0.25s ease;
 }
+
 .wc-android-signal-group {
   display: flex;
   align-items: flex-end;
   gap: 5px;
   height: 39px;
 }
+
 .wc-android-signal,
 .wc-android-wifi {
   display: block;
   fill: #000;
   flex: 0 0 auto;
 }
+
 .wc-android-signal {
   width: 39px;
   height: 39px;
 }
+
 .wc-android-wifi {
   width: 54px;
   height: 39px;
 }
+
 .wc-android-battery {
   box-sizing: border-box;
   width: 72px;
@@ -203,7 +237,8 @@
   overflow: visible;
   flex: 0 0 auto;
 }
-.wc-android-battery > i {
+
+.wc-android-battery>i {
   position: absolute;
   right: -7px;
   top: 10px;
@@ -212,6 +247,7 @@
   border-radius: 0 3px 3px 0;
   background: rgba(0, 0, 0, 0.72);
 }
+
 .wc-android-battery-fill {
   position: absolute;
   left: 0;
@@ -221,6 +257,7 @@
   border-radius: 5px;
   background: #111;
 }
+
 .wc-android-battery strong {
   position: relative;
   z-index: 1;
@@ -232,20 +269,25 @@
   letter-spacing: -1px;
   text-rendering: geometricPrecision;
 }
+
 .wc-android-battery-sparse strong {
   color: #111;
 }
+
 .wc-android-battery-low .wc-android-battery-fill,
-.wc-android-battery-low > i {
+.wc-android-battery-low>i {
   background: #e5484d;
 }
+
 .wc-android-battery-low {
   border-color: #e5484d;
 }
+
 .wc-phone-android .wc-status-icons,
 .wc-phone-xiaomi13 .wc-status-icons {
   gap: 14px;
 }
+
 .wc-phone-android .wc-time,
 .wc-phone-xiaomi13 .wc-time {
   font-size: 42px;
@@ -259,12 +301,14 @@
   align-items: center;
   padding: 0 50px;
 }
+
 .wc-nav-left {
   width: 150px;
   display: flex;
   align-items: center;
   position: relative;
 }
+
 .wc-nav-badge {
   position: absolute;
   font-size: 36px;
@@ -280,25 +324,30 @@
   left: 45px;
   font-weight: 600;
 }
+
 .wc-nav-center {
   flex: 1;
   display: flex;
   justify-content: center;
 }
+
 .wc-nav-center span {
   font-size: 51px;
   font-weight: 500;
 }
+
 .wc-nav-right {
   width: 150px;
   display: flex;
   justify-content: flex-end;
 }
+
 .wc-nav-dots {
   display: flex;
   gap: 12px;
   align-items: center;
 }
+
 .wc-nav-dots i {
   width: 12px;
   height: 12px;
@@ -321,10 +370,12 @@
   background-repeat: no-repeat;
   background-size: cover;
 }
+
 .wc-chat-body-image .wc-nick {
   color: rgba(255, 255, 255, 0.96);
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
 }
+
 .wc-chat-body-image .wc-notice-bg {
   padding: 8px 18px;
   border-radius: 8px;
@@ -332,8 +383,17 @@
   color: #fff;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
-.wc-chat-body::-webkit-scrollbar { width: 0; display: none; }
-.wc-chat-body { scrollbar-width: none; -ms-overflow-style: none; }
+
+.wc-chat-body::-webkit-scrollbar {
+  width: 0;
+  display: none;
+}
+
+.wc-chat-body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
 .wc-chat-content {
   padding: 36px;
 }
@@ -344,9 +404,11 @@
   position: relative;
   display: flex;
 }
+
 .wc-dialog-right {
   justify-content: flex-end;
 }
+
 .wc-face {
   width: 123px;
   height: 123px;
@@ -356,14 +418,17 @@
   position: absolute;
   top: 0;
 }
+
 .wc-face img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
+
 .wc-dialog-right .wc-face {
   right: 0;
 }
+
 .wc-body {
   display: flex;
   flex-direction: column;
@@ -371,11 +436,13 @@
   margin-right: 140px;
   max-width: calc(100% - 340px);
 }
+
 .wc-dialog-right .wc-body {
   margin-left: 140px;
   margin-right: 160px;
   align-items: flex-end;
 }
+
 .wc-nick {
   font-size: 33px;
   color: #999;
@@ -383,6 +450,7 @@
   line-height: 1;
   padding-left: 6px;
 }
+
 .wc-dialog-right .wc-nick {
   text-align: right;
   padding-right: 6px;
@@ -401,6 +469,7 @@
   line-height: 1.4;
   min-height: 80px;
 }
+
 .wc-arrow {
   content: '';
   background: #fff;
@@ -413,6 +482,7 @@
   transform: rotate(45deg);
   display: block;
 }
+
 .wc-dialog-right .wc-arrow {
   left: auto;
   right: -10px;
@@ -427,12 +497,17 @@
   background: none !important;
   overflow: hidden;
 }
-.wc-bubble-image .wc-arrow { display: none; }
+
+.wc-bubble-image .wc-arrow {
+  display: none;
+}
+
 .wc-bubble-image img {
   max-width: 420px;
   max-height: 420px;
   display: block;
 }
+
 .wc-img-placeholder {
   width: 300px;
   height: 240px;
@@ -444,6 +519,7 @@
   background: #f5f5f5;
   border-radius: 8px;
 }
+
 .wc-img-placeholder span {
   font-size: 32px;
   color: #999;
@@ -456,9 +532,11 @@
   align-items: flex-start;
   max-width: 700px;
 }
+
 .wc-dialog-right .wc-voice-stack {
   align-items: flex-end;
 }
+
 .wc-bubble-voice {
   display: flex;
   align-items: center;
@@ -466,17 +544,20 @@
   padding-top: 25px;
   padding-bottom: 25px;
 }
+
 .wc-voice-wave {
   width: 34px;
   height: 49px;
   flex: 0 0 auto;
   object-fit: contain;
 }
+
 .wc-voice-dur {
   font-size: 42px;
   padding: 0 12px;
   white-space: nowrap;
 }
+
 .wc-voice-unread {
   position: absolute;
   right: -62px;
@@ -486,6 +567,7 @@
   border-radius: 50%;
   background: #e75e58;
 }
+
 .wc-voice-transcript {
   display: inline-block;
   width: fit-content;
@@ -512,6 +594,7 @@
   border-radius: 15px;
   overflow: visible;
 }
+
 .wc-rp-content {
   display: flex;
   height: 192px;
@@ -519,6 +602,7 @@
   position: relative;
   padding: 0 30px;
 }
+
 .wc-rp-content::after {
   content: '';
   background: #f0b36f;
@@ -528,6 +612,7 @@
   bottom: 0;
   left: 0;
 }
+
 .wc-rp-icon {
   width: 120px;
   height: 120px;
@@ -536,16 +621,19 @@
   justify-content: center;
   flex-shrink: 0;
 }
+
 .wc-rp-icon img {
   width: 120px;
   height: 120px;
   display: block;
   object-fit: contain;
 }
+
 .wc-rp-icon-redpacket {
   width: 111px;
   padding-left: 9px;
 }
+
 .wc-rp-info {
   flex: 1;
   display: flex;
@@ -553,6 +641,7 @@
   margin-left: 30px;
   overflow: hidden;
 }
+
 .wc-rp-info span {
   font-size: 48px;
   color: #fff;
@@ -560,17 +649,20 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
 .wc-rp-info small {
   font-size: 36px;
   color: #fff;
   opacity: 0.85;
 }
+
 .wc-rp-bottom {
   height: 71px;
   display: flex;
   align-items: center;
   padding: 0 30px;
 }
+
 .wc-rp-bottom span {
   font-size: 36px;
   color: #faecda;
@@ -585,6 +677,7 @@
   flex: 1;
   margin-bottom: 50px;
 }
+
 .wc-notice-bg {
   background: none;
   color: #b0b0b0;
@@ -598,10 +691,12 @@
   flex-shrink: 0;
   width: 100%;
 }
+
 .wc-bottom-chat {
   height: 170px;
   border-top: 1px solid #e0e0e0;
 }
+
 .wc-bottom-inner {
   display: flex;
   align-items: center;
@@ -617,12 +712,14 @@
   justify-content: center;
   flex-shrink: 0;
 }
+
 .wc-bottom-icon svg,
 .wc-bottom-icon img {
   width: 72px;
   height: 72px;
   object-fit: contain;
 }
+
 .wc-input-box {
   height: 108px;
   background: #fff;
@@ -634,18 +731,21 @@
   justify-content: flex-end;
   padding-right: 10px;
 }
+
 .wc-input-mic {
   width: 88px;
   height: 88px;
   opacity: 1;
 }
+
 .wc-home-indicator {
   width: 100%;
   height: 102px;
   display: flex;
   align-items: center;
-  justify-content: center;  
+  justify-content: center;
 }
+
 .wc-home-indicator i {
   display: block;
   width: 402px;
@@ -654,13 +754,58 @@
   border-radius: 10px;
   font-style: normal;
 }
-.wc-image-check { display: block; font-size: 24px; padding: 12px; color: #496254; background: #f0faf4; }
-.wc-image-recovery { display: grid; gap: 12px; padding: 16px; max-width: 480px; color: #704519; background: #fff7e9; font-size: 26px; line-height: 1.5; }
-.wc-image-recovery > div { display: flex; gap: 10px; flex-wrap: wrap; }
-.wc-image-recovery button { font-size: 26px; height: auto; padding: 10px 16px; }
-.wc-resource-notice { width: 100%; flex-shrink: 0; padding: 10px; margin-bottom: 8px; border: 1px solid #ead7b7; border-radius: 8px; background: #fff9ef; color: #704519; font-size: 12px; line-height: 1.6; }
-.wc-resource-notice p { margin: 0 0 6px; }
-.wc-resource-notice button { margin: 0 6px 4px 0; }
+
+.wc-image-check {
+  display: block;
+  font-size: 24px;
+  padding: 12px;
+  color: #496254;
+  background: #f0faf4;
+}
+
+.wc-image-recovery {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  max-width: 480px;
+  color: #704519;
+  background: #fff7e9;
+  font-size: 26px;
+  line-height: 1.5;
+}
+
+.wc-image-recovery>div {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wc-image-recovery button {
+  font-size: 26px;
+  height: auto;
+  padding: 10px 16px;
+}
+
+.wc-resource-notice {
+  width: 100%;
+  flex-shrink: 0;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #ead7b7;
+  border-radius: 8px;
+  background: #fff9ef;
+  color: #704519;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.wc-resource-notice p {
+  margin: 0 0 6px;
+}
+
+.wc-resource-notice button {
+  margin: 0 6px 4px 0;
+}
 
 
 .wc-phone-xiaomi13 .wc-bottom-chat {
@@ -668,7 +813,8 @@
   padding: 22px;
   border-top: 1px solid #e0e0e0;
 }
-.wc-phone-xiaomi13 .wc-bottom-inner{
+
+.wc-phone-xiaomi13 .wc-bottom-inner {
   padding: 0px;
   gap: 22px;
 }
@@ -681,7 +827,7 @@
 }
 
 
-.wc-phone-xiaomi13 .wc-input-box{
+.wc-phone-xiaomi13 .wc-input-box {
   height: 108px;
   justify-content: center;
   padding: 22px;
@@ -690,6 +836,7 @@
   border-radius: 16.2px;
   box-sizing: border-box;
 }
+
 .wc-phone-xiaomi13 .wc-input-box span {
   text-align: center;
   font-family: "MiSans", sans-serif;
@@ -699,6 +846,7 @@
   font-weight: 330;
   font-variation-settings: "wght" 330;
 }
+
 .wc-phone-xiaomi13 .wc-bottom-icon svg,
 .wc-phone-xiaomi13 .wc-bottom-icon img {
   width: 86px;
@@ -711,12 +859,13 @@
 .wc-phone-xiaomi13 .wc-home-indicator {
   height: 44px;
 
-  
+
 }
+
 .wc-phone-xiaomi13 .wc-home-indicator i {
   width: 418px;
   height: 11px;
-  background: #3d3d3d; 
+  background: #3d3d3d;
   border-radius: 6px;
   border: 1px solid #808080;
 }
@@ -726,17 +875,76 @@
   font-size: 46px;
   font-weight: 330;
   font-variation-settings: "wght" 330;
-  padding: 22px 32px 22px 46px;
+  padding: 24px 32px 20px 46px;
+  min-height: 111px;
+
 }
+
+.wc-phone-xiaomi13 .wc-chat-content {
+  padding: 16px;
+}
+
+.wc-phone-xiaomi13 .wc-dialog {
+  margin-bottom: 0px;
+
+}
+
+.wc-phone-xiaomi13 .wc-face {
+  width: 140px;
+  height: 140px;
+  padding: 16px;
+}
+
+.wc-phone-xiaomi13 .wc-face img {
+  width: 108px;
+  height: 108px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.wc-phone-xiaomi13 .wc-body {
+
+  padding: 16px 0px 16px 0px;
+  margin-left: 154px;
+  margin-right: 152px;
+  max-width: calc(100%);
+}
+
+.wc-phone-xiaomi13 .wc-dialog-right .wc-body {
+  margin-left: 152px;
+  margin-right: 154px;
+  align-items: flex-end;
+}
+.wc-phone-xiaomi13 .wc-arrow {
+    top: 44px;
+    width: 20px;
+    height: 20px;
+}
+.wc-phone-xiaomi13 .wc-bubble {
+  font-family: "MiSans", sans-serif;
+  font-size: 46px;
+  font-weight: 330;
+  font-variation-settings: "wght" 330;
+  padding: 22px 32px 22px 32px;
+  border-radius: 12px;
+  letter-spacing: -1px;
+  text-spacing-trim: space-all;
+  line-break: anywhere;
+  font-feature-settings: "halt" 0;
+
+}
+
+.wc-phone-xiaomi13 .wc-dialog-right .wc-bubble{
+  padding: 22px 32px 22px 32px;
+}
+
+
 
 /* 
 .wc-phone-xiaomi13 .wc-chat-content {
     padding: 16px;
 }
-.wc-phone-xiaomi13 .wc-dialog {
-    margin-bottom: 0px;
 
-}
 .wc-phone-xiaomi13 .wc-face {
     display: flex;
     width: 140px;
